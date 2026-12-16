@@ -22,7 +22,7 @@ jobs:
         run: |
           git config user.name "lexpat-awards[bot]"
           git config user.email "lexpat-awards[bot]@users.noreply.github.com"
-          git add data/awards.json data/weekly.md
+          git add data/awards.json data/weekly.md data/companies.csv
           if ! git diff --cached --quiet; then
             git commit -m "Refresh federal contract leads"
             git push
