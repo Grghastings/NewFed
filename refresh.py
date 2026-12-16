@@ -121,6 +121,30 @@ def enrich(awards):
 
 def atomic(path, contents):
     tmp=path.with_suffix(path.suffix+'.tmp');tmp.write_text(contents,encoding='utf-8');tmp.replace(path)
+def export_leads(awards,metadata):
+    # One highest-priority award per company, using UEI when provided, for weekly outreach.
+    seen=set(); top=[]
+    for a in awards:
+        if a['score']<60: continue
+        k=a['uei'] or norm(a['company'])
+        if k not in seen: top.append(a);seen.add(k)
+        if len(top)==100: break
+    lines=[f'# Lexpat — top {len(top)} contract leads',f'Updated {TODAY} | {START} to {TODAY}', '', metadata['method'],'']
+    for i,a in enumerate(top,1):
+        lines.extend([f"## {i}. {a['company']} — {a['score']}/100",f"{a['agency']} | ${a['amount']:,.0f} obligated | Awarded {a['award_date']}",a['description'],f"**Business designation:** {a.get('business_designation','Unknown')} | **Potential value:** {a.get('potential_value') if a.get('potential_value') is not None else 'Unknown'}",f"**Lexpat angle:** {a['pitch']}",f"[Award {a['award_id']}]({a['url']}) — {a['caution']}",f"**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.",''])
+    atomic(DATA/'weekly.md','\n'.join(lines))
+    import io
+    out=io.StringIO(newline='')
+    fields=['company','uei','business_designation','parent_company','award_id','agency','subagency','amount','potential_value','award_date','end_date','location','score','categories','description','pitch','set_aside','subcontracting_plan','reported_subawards','caution','url']
+    writer=csv.DictWriter(out,fieldnames=fields,extrasaction='ignore')
+    writer.writeheader()
+    def cell(v):
+        if isinstance(v,list): v='; '.join(v)
+        if isinstance(v,str) and v.startswith(('=','+','-','@','\t','\r')): v="'"+v
+        return v
+    for a in top: writer.writerow({k:cell(a.get(k)) for k in fields})
+    atomic(DATA/'companies.csv',out.getvalue())
+
 def main():
     DATA.mkdir(exist_ok=True)
     terms=sorted(set(t for terms,pitch in AREAS.values() for t in terms))
@@ -144,17 +168,7 @@ def main():
     metadata={'updated_at':dt.datetime.now(dt.timezone.utc).isoformat(),'start':str(START),'end':str(TODAY),'minimum':MIN,'queries':len(terms),'raw_awards':len(rows),'capped_queries':capped,'method':'Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days.'}
     enrich(awards)
     atomic(DATA/'awards.json',json.dumps({'meta':metadata,'awards':awards},ensure_ascii=False,indent=2))
-    # One highest-priority award per company, using UEI when provided, for weekly outreach.
-    seen=set(); top=[]
-    for a in awards:
-        if a['score']<60: continue
-        k=a['uei'] or norm(a['company'])
-        if k not in seen: top.append(a);seen.add(k)
-        if len(top)==100: break
-    lines=[f'# Lexpat — top {len(top)} contract leads',f'Updated {TODAY} | {START} to {TODAY}', '', metadata['method'],'']
-    for i,a in enumerate(top,1):
-        lines.extend([f"## {i}. {a['company']} — {a['score']}/100",f"{a['agency']} | ${a['amount']:,.0f} obligated | Awarded {a['award_date']}",a['description'],f"**Business designation:** {a.get('business_designation','Unknown')} | **Potential value:** {a.get('potential_value') if a.get('potential_value') is not None else 'Unknown'}",f"**Lexpat angle:** {a['pitch']}",f"[Award {a['award_id']}]({a['url']}) — {a['caution']}",f"**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.",''])
-    atomic(DATA/'weekly.md','\n'.join(lines))
+    export_leads(awards,metadata)
     print(f'Saved {len(awards)} screened awards from {len(rows)} unique records.')
 if __name__=='__main__': main()
 
