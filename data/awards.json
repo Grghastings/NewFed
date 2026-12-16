@@ -1,0 +1,1578 @@
+{
+  "meta": {
+    "updated_at": "2026-12-16T14:22:11.551059+00:00",
+    "start": "2026-06-19",
+    "end": "2026-12-16",
+    "minimum": 1000000,
+    "queries": 66,
+    "raw_awards": 68,
+    "capped_queries": [],
+    "method": "Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Company size and contact details are unverified. DoD data may lag 90 days."
+  },
+  "awards": [
+    {
+      "id": "CONT_AWD_19AQMM26F7119_1900_19AQMM19A0280_1900",
+      "award_id": "19AQMM26F7119",
+      "company": "DELOITTE CONSULTING LLP",
+      "uei": "CKV2L9GZKJK3",
+      "description": "LITIGATION SUPPORT SERVICES",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 6235943.96,
+      "award_date": "2026-09-30",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541611",
+      "psc": "R418",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "litigation support"
+      ],
+      "search_terms": [
+        "litigation support"
+      ],
+      "score": 87,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 15,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F7119_1900_19AQMM19A0280_1900/"
+    },
+    {
+      "id": "CONT_AWD_15JPSS27F00000063_1501_15JPSS20D00000035_1501",
+      "award_id": "15JPSS27F00000063",
+      "company": "PAE GOVERNMENT SERVICES, INC.",
+      "uei": "JENBF1KKWZ93",
+      "description": "WESTERN HEM DIGITAL FORENSICS",
+      "agency": "Department of Justice",
+      "subagency": "Offices, Boards and Divisions",
+      "amount": 1000000.0,
+      "award_date": "2026-11-04",
+      "start_date": "2026-11-04",
+      "end_date": "2027-07-31",
+      "naics": "541611",
+      "psc": "R418",
+      "location": "CHANTILLY, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "digital forensics"
+      ],
+      "search_terms": [
+        "digital forensic",
+        "digital forensics"
+      ],
+      "score": 85,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000063_1501_15JPSS20D00000035_1501/"
+    },
+    {
+      "id": "CONT_AWD_140D0427C0152_1406_-NONE-_-NONE-",
+      "award_id": "140D0427C0152",
+      "company": "VANTOR SERVICES INC.",
+      "uei": "FUYKYYM9YCQ9",
+      "description": "EXPANDING THE IMPLEMENTATION OF AI / ML TO PERFORM FORENSIC ANALYSIS OF HISTORIC AND NEW DATA TO IDENTIFY EXTREMELY LOW FREQUENCY SUSPECT ACTIVITIES NOT CURRENTLY KNOWN TO BE OCCURRING.",
+      "agency": "Department of the Interior",
+      "subagency": "Departmental Offices",
+      "amount": 4398854.96,
+      "award_date": "2026-10-23",
+      "start_date": "2026-10-26",
+      "end_date": "2029-10-25",
+      "naics": "541715",
+      "psc": "AJ11",
+      "location": "CHANTILLY, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "forensic analysis"
+      ],
+      "search_terms": [
+        "forensic analysis"
+      ],
+      "score": 85,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 10
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_140D0427C0152_1406_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_7571MN26F80124_7571_NNG15SD26B_8000",
+      "award_id": "7571MN26F80124",
+      "company": "THUNDERCAT TECHNOLOGY, LLC",
+      "uei": "UER4AJLUB8D5",
+      "description": "OPEN-SOURCE INTELLIGENCE (OSINT) SPONSOR MONITORING AND VETTING",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Office of the Assistant Secretary for Financial Resources",
+      "amount": 9064124.0,
+      "award_date": "2026-09-24",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541519",
+      "psc": "R425",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "OSINT",
+        "open source intelligence"
+      ],
+      "search_terms": [
+        "OSINT",
+        "open source intelligence"
+      ],
+      "score": 84,
+      "score_breakdown": {
+        "scope evidence": 35,
+        "service signal": 15,
+        "value": 15,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26F80124_7571_NNG15SD26B_8000/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000130_7012_70CMSD26D00000001_7012",
+      "award_id": "70CMSD26FR0000130",
+      "company": "CELLEBRITE INC",
+      "uei": "MBBKMVW4UQN7",
+      "description": "THIS CONTRACT PROVIDES CELLEBRITE PRODUCTS AND SERVICES TO SUPPORT HOMELAND SECURITY INVESTIGATIONS WITH DIGITAL FORENSIC CAPABILITIES, TECHNICAL SUPPORT, AND RELATED MISSION NEEDS",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 12794860.0,
+      "award_date": "2026-09-15",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541519",
+      "psc": "7A21",
+      "location": "FAIRFAX, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "digital forensic"
+      ],
+      "search_terms": [
+        "digital forensic",
+        "digital forensics"
+      ],
+      "score": 83,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000130_7012_70CMSD26D00000001_7012/"
+    },
+    {
+      "id": "CONT_AWD_15JPSS26F00001694_1501_47QTCA26D003Z_4732",
+      "award_id": "15JPSS26F00001694",
+      "company": "RANK ONE COMPUTING CORPORATION",
+      "uei": "J957CC5XMTK7",
+      "description": "DEVELOPMENT AND SUPPORT OF A DIGITAL EVIDENCE REVIEW PLATFORM (DERP) FOR INGESTION, REVIEW, ANALYSIS, AND PRODUCTION OF EDISCOVERY CONTENT, INCLUDING CELL PHONE AND SOCIAL MEDIA DATA, SUPPORTING FEDERAL PROSECUTIONS.",
+      "agency": "Department of Justice",
+      "subagency": "Offices, Boards and Divisions",
+      "amount": 7414143.8,
+      "award_date": "2026-09-14",
+      "start_date": "2026-09-22",
+      "end_date": "2027-09-21",
+      "naics": "513210",
+      "psc": "DA01",
+      "location": "DENVER, CO, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "digital evidence"
+      ],
+      "search_terms": [
+        "digital evidence",
+        "prosecution"
+      ],
+      "score": 83,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS26F00001694_1501_47QTCA26D003Z_4732/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000091_7012_70CMSD23D00000002_7012",
+      "award_id": "70CMSD26FR0000091",
+      "company": "GUIDEHOUSE INC.",
+      "uei": "N9NJK877QJK9",
+      "description": "THIS TASK ORDER PROVIDES FINANCIAL FORENSIC SUPPORT SERVICES TO HOMELAND SECURITY INVESTIGATIONS FINANCIAL CRIMES UNIT FOR INVESTIGATIONS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 2115427.72,
+      "award_date": "2026-08-31",
+      "start_date": "2026-09-24",
+      "end_date": "2027-03-23",
+      "naics": "541219",
+      "psc": "R703",
+      "location": "MCLEAN, VA, UNITED STATES",
+      "categories": [
+        "Financial crime & sanctions"
+      ],
+      "matched_terms": [
+        "financial crimes",
+        "financial forensic"
+      ],
+      "search_terms": [
+        "financial crimes",
+        "financial forensic"
+      ],
+      "score": 83,
+      "score_breakdown": {
+        "scope evidence": 43,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000091_7012_70CMSD23D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_15JPSS27F00000032_1501_15JPSS20D00000035_1501",
+      "award_id": "15JPSS27F00000032",
+      "company": "PAE GOVERNMENT SERVICES, INC.",
+      "uei": "JENBF1KKWZ93",
+      "description": "WESTERN HEM DIGITAL FORENSICS",
+      "agency": "Department of Justice",
+      "subagency": "Offices, Boards and Divisions",
+      "amount": 2000000.0,
+      "award_date": "2026-10-17",
+      "start_date": "2026-10-19",
+      "end_date": "2027-07-31",
+      "naics": "541611",
+      "psc": "R418",
+      "location": "CHANTILLY, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "digital forensics"
+      ],
+      "search_terms": [
+        "digital forensic",
+        "digital forensics"
+      ],
+      "score": 82,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000032_1501_15JPSS20D00000035_1501/"
+    },
+    {
+      "id": "CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732",
+      "award_id": "70B04C26F00001107",
+      "company": "CONTACT GOVERNMENT SERVICES LLC",
+      "uei": "H2GERTM5PNH3",
+      "description": "LEGAL STAFFING SUPPORT AND EDISCOVERY SERVICES",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "amount": 4969662.43,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-04-14",
+      "naics": "541611",
+      "psc": "R499",
+      "location": "ASHBURN, VA, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "legal staffing"
+      ],
+      "search_terms": [
+        "legal staffing"
+      ],
+      "score": 82,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732/"
+    },
+    {
+      "id": "CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012",
+      "award_id": "70RDA126FC0000055",
+      "company": "ADC LTD NM",
+      "uei": "NNK9K1JVKNU1",
+      "description": "DHS BACKGROUND INVESTIGATIVE SERVICES",
+      "agency": "Department of Homeland Security",
+      "subagency": "Office of Procurement Operations",
+      "amount": 2499950.0,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-29",
+      "end_date": "2027-03-28",
+      "naics": "561612",
+      "psc": "R615",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "investigative services"
+      ],
+      "search_terms": [
+        "investigative services"
+      ],
+      "score": 82,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000160_7012_70CMSD23D00000002_7012",
+      "award_id": "70CMSD26FR0000160",
+      "company": "GUIDEHOUSE INC.",
+      "uei": "N9NJK877QJK9",
+      "description": "THIS TASK ORDER ESTABLISHES FINANCIAL FORENSIC SUPPORT SERVICES FOR HOMELAND SECURITY INVESTIGATIONS, NATIONAL WORKFORCE COMPLIANCE CENTER TO SUPPORT ONGOING INVESTIGATIONS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 2478974.92,
+      "award_date": "2026-09-23",
+      "start_date": "2026-09-28",
+      "end_date": "2027-09-27",
+      "naics": "541219",
+      "psc": "R703",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Financial crime & sanctions"
+      ],
+      "matched_terms": [
+        "financial forensic"
+      ],
+      "search_terms": [
+        "financial forensic"
+      ],
+      "score": 82,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000160_7012_70CMSD23D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732",
+      "award_id": "70FA9026F00000006",
+      "company": "NOBLIS, INC.",
+      "uei": "NPJ9GV7K4CL1",
+      "description": "FOR INTELLIGENCE SUPPORT SERVICES TO ENSURE UNINTERRUPTED PROGRAMMATIC SUPPORT FOR THE CBRN MISSION",
+      "agency": "Department of Homeland Security",
+      "subagency": "Federal Emergency Management Agency",
+      "amount": 5387680.62,
+      "award_date": "2026-09-30",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "811121",
+      "psc": "R499",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "intelligence support"
+      ],
+      "search_terms": [
+        "intelligence support"
+      ],
+      "score": 79,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 15,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732/"
+    },
+    {
+      "id": "CONT_AWD_2099AB26F00019_2099_2099AB26A00001_2099",
+      "award_id": "2099AB26F00019",
+      "company": "MORRISON & FOERSTER LLP",
+      "uei": "K7AEZ1QKWLR7",
+      "description": "LEGAL SERVICES TO SUPPORT TREASURY FINANCE AND INVESTMENT PROGRAMS / ORDER AWARD",
+      "agency": "Department of the Treasury",
+      "subagency": "Treasury Common Services Center",
+      "amount": 1318575.0,
+      "award_date": "2026-09-09",
+      "start_date": "2026-09-09",
+      "end_date": "2027-09-08",
+      "naics": "541110",
+      "psc": "R418",
+      "location": "SAN FRANCISCO, CA, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "legal services"
+      ],
+      "search_terms": [
+        "legal services"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2099AB26F00019_2099_2099AB26A00001_2099/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000108_7012_70CMSD23D00000002_7012",
+      "award_id": "70CMSD26FR0000108",
+      "company": "GUIDEHOUSE INC.",
+      "uei": "N9NJK877QJK9",
+      "description": "THIS TASK ORDER ESTABLISHES FINANCIAL FORENSIC SUPPORT FOR HOMELAND SECURITY INVESTIGATIONS (HSI) INFORMATION EXCHANGE UNIT (IXU) TO SUPPORT ACTIVE INVESTIGATIONS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 2344113.2,
+      "award_date": "2026-09-03",
+      "start_date": "2026-09-10",
+      "end_date": "2027-09-09",
+      "naics": "541219",
+      "psc": "R703",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Financial crime & sanctions"
+      ],
+      "matched_terms": [
+        "financial forensic"
+      ],
+      "search_terms": [
+        "financial forensic"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000108_7012_70CMSD23D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_FA701426F0271_9700_FA701425D0007_9700",
+      "award_id": "FA701426F0271",
+      "company": "DELOITTE CONSULTING LLP",
+      "uei": "CKV2L9GZKJK3",
+      "description": "DEFENSE CYBER TRAINING ACADEMY (CTA) SPECIAL VICTIM INVESTIGATION AND PROSECUTION (SVIP) - CYBER COURSE DEVELOPMENT",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 1237891.7,
+      "award_date": "2026-08-24",
+      "start_date": "2026-09-01",
+      "end_date": "2027-05-01",
+      "naics": "611430",
+      "psc": "U099",
+      "location": "ANDREWS AFB, MD, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "prosecution"
+      ],
+      "search_terms": [
+        "prosecution"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA701426F0271_9700_FA701425D0007_9700/"
+    },
+    {
+      "id": "CONT_AWD_FA300226C0008_9700_-NONE-_-NONE-",
+      "award_id": "FA300226C0008",
+      "company": "INFLOWLOGISTICS, LLC",
+      "uei": "MYF5J9XVAJK1",
+      "description": "READINESS TRAINING AND SECURITY COOPERATION TRAINING PERSONNEL SUPPORT",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 3919233.8,
+      "award_date": "2026-08-21",
+      "start_date": "2026-08-21",
+      "end_date": "2027-08-20",
+      "naics": "541330",
+      "psc": "U008",
+      "location": "RANDOLPH AFB, TX, UNITED STATES",
+      "categories": [
+        "International security & defense"
+      ],
+      "matched_terms": [
+        "security cooperation"
+      ],
+      "search_terms": [
+        "security cooperation"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Security-sector legal advisory, international law, policy and operational legal training.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA300226C0008_9700_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_89303026FGC400023_8900_89303026DGC000012_8900",
+      "award_id": "89303026FGC400023",
+      "company": "WITS SOLUTIONS INC.",
+      "uei": "T2F7NSL7DQA4",
+      "description": "LEGAL SERVICES",
+      "agency": "Department of Energy",
+      "subagency": "Department of Energy",
+      "amount": 1000000.0,
+      "award_date": "2026-08-11",
+      "start_date": "2026-08-11",
+      "end_date": "2027-08-10",
+      "naics": "541110",
+      "psc": "R418",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "legal services"
+      ],
+      "search_terms": [
+        "legal services"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_89303026FGC400023_8900_89303026DGC000012_8900/"
+    },
+    {
+      "id": "CONT_AWD_9523ZY26F0041_9507_47QSMA19D08PL_4732",
+      "award_id": "9523ZY26F0041",
+      "company": "DELOITTE FINANCIAL ADVISORY SERVICES LLP",
+      "uei": "XGEYUR1V3F75",
+      "description": "LITIGATION SUPPORT SERVICES",
+      "agency": "Commodity Futures Trading Commission",
+      "subagency": "Commodity Futures Trading Commission",
+      "amount": 4158372.0,
+      "award_date": "2026-08-07",
+      "start_date": "2026-08-05",
+      "end_date": "2027-08-04",
+      "naics": "541611",
+      "psc": "R425",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "litigation support"
+      ],
+      "search_terms": [
+        "litigation support"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_9523ZY26F0041_9507_47QSMA19D08PL_4732/"
+    },
+    {
+      "id": "CONT_AWD_2099AC26F00005_2099_47QTCA24D00AA_4732",
+      "award_id": "2099AC26F00005",
+      "company": "THUNDERYARD SOLUTIONS LLC",
+      "uei": "KVN6RKMNNJX4",
+      "description": "INTELLIGENCE ANALYSIS AND PUBLICATION SERVICES SUPPORT - BRIDGE CONTRACT",
+      "agency": "Department of the Treasury",
+      "subagency": "Treasury Common Services Center",
+      "amount": 1756888.0,
+      "award_date": "2026-07-24",
+      "start_date": "2026-07-24",
+      "end_date": "2027-07-23",
+      "naics": "541519",
+      "psc": "R499",
+      "location": "WESTLAKE, OH, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "intelligence analysis"
+      ],
+      "search_terms": [
+        "intelligence analysis"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2099AC26F00005_2099_47QTCA24D00AA_4732/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000049_7012_70CMSD23D00000002_7012",
+      "award_id": "70CMSD26FR0000049",
+      "company": "GUIDEHOUSE INC.",
+      "uei": "N9NJK877QJK9",
+      "description": "THIS TASK ORDER SUPPORTS HOMELAND SECURITY INVESTIGATIONS, HOMELAND SECURITY TASK FORCE, BY PROVIDING FINANCIAL FORENSIC SUPPORT SERVICES FOR INVESTIGATIONS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 2099414.24,
+      "award_date": "2026-07-16",
+      "start_date": "2026-07-17",
+      "end_date": "2027-07-16",
+      "naics": "541219",
+      "psc": "R703",
+      "location": "SPRING, TX, UNITED STATES",
+      "categories": [
+        "Financial crime & sanctions"
+      ],
+      "matched_terms": [
+        "financial forensic"
+      ],
+      "search_terms": [
+        "financial forensic"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000049_7012_70CMSD23D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_HQ003426FE330_9700_HQ003426DE004_9700",
+      "award_id": "HQ003426FE330",
+      "company": "DELOITTE CONSULTING LLP",
+      "uei": "CKV2L9GZKJK3",
+      "description": "JOINT DATA AND ANALYTIC SUPPORT (JDS) INTELLIGENCE ANALYSIS AND DATA SUPPORT SERVICES",
+      "agency": "Department of Defense",
+      "subagency": "Washington Headquarters Services",
+      "amount": 1367720.81,
+      "award_date": "2026-07-02",
+      "start_date": "2026-07-14",
+      "end_date": "2027-04-20",
+      "naics": "541611",
+      "psc": "R499",
+      "location": "ALEXANDRIA, VA, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "intelligence analysis"
+      ],
+      "search_terms": [
+        "intelligence analysis"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003426FE330_9700_HQ003426DE004_9700/"
+    },
+    {
+      "id": "CONT_AWD_HT942626CE012_9700_-NONE-_-NONE-",
+      "award_id": "HT942626CE012",
+      "company": "TELSPACE SOLUTIONS, LLC",
+      "uei": "US9NAHYCKR23",
+      "description": "DEFENSE HEALTH AGENCY, OFFICE OF GENERAL COUNSEL, MEDICAL RESEARCH AND DEVELOPMENT LAW BRANCH, INTELLECTUAL PROPERTY DIVISION, PATENT PROSECUTION SUPPORT SERVICES",
+      "agency": "Department of Defense",
+      "subagency": "Defense Health Agency",
+      "amount": 1500000.0,
+      "award_date": "2026-07-01",
+      "start_date": "2026-07-06",
+      "end_date": "2027-07-05",
+      "naics": "541990",
+      "psc": "R418",
+      "location": "CHANTILLY, VA, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "prosecution"
+      ],
+      "search_terms": [
+        "prosecution"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HT942626CE012_9700_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000053_7012_70CMSD23D00000002_7012",
+      "award_id": "70CMSD26FR0000053",
+      "company": "GUIDEHOUSE INC.",
+      "uei": "N9NJK877QJK9",
+      "description": "THIS TASK ORDER SUPPORTS HOMELAND SECURITY INVESTIGATIONS, ASSET FORFEITURE UNIT, BY PROVIDING FINANCIAL FORENSIC SUPPORT SERVICES SUPPORTING SYSTEM DEVELOPMENT-DIGITIZATION INITIATIVE OF THE REVERSE ASSET SHARING PROCESS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1034504.81,
+      "award_date": "2026-06-24",
+      "start_date": "2026-06-29",
+      "end_date": "2027-06-28",
+      "naics": "541219",
+      "psc": "R703",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Financial crime & sanctions"
+      ],
+      "matched_terms": [
+        "financial forensic"
+      ],
+      "search_terms": [
+        "financial forensic"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000053_7012_70CMSD23D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_SP470926F0056_9700_SP470924D0079_9700",
+      "award_id": "SP470926F0056",
+      "company": "ACCENTURE FEDERAL SERVICES LLC",
+      "uei": "C47BNA8GM833",
+      "description": "REQUIREMENT FOR THE LAW ENFORCEMENT SUPPORT OFFICE (LESO) IN SUPPORT OF THE FEDERAL EXCESS PROPERTY MANAGEMENT INFORMATION SYSTEM (FEPMIS).",
+      "agency": "Department of Defense",
+      "subagency": "Defense Logistics Agency",
+      "amount": 1809135.42,
+      "award_date": "2026-06-22",
+      "start_date": "2026-06-22",
+      "end_date": "2027-06-21",
+      "naics": "541519",
+      "psc": "DG01",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "law enforcement support"
+      ],
+      "search_terms": [
+        "law enforcement support"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_SP470926F0056_9700_SP470924D0079_9700/"
+    },
+    {
+      "id": "CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009",
+      "award_id": "70US0927F1DHS2686",
+      "company": "MONKTON, INC.",
+      "uei": "C5KZP6XF5J98",
+      "description": "TASK ORDER FOR OSINT SUPPORT SERVICES.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Secret Service",
+      "amount": 3450096.0,
+      "award_date": "2026-11-30",
+      "start_date": "2026-12-01",
+      "end_date": "2027-11-30",
+      "naics": "541519",
+      "psc": "DH01",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "OSINT"
+      ],
+      "search_terms": [
+        "OSINT"
+      ],
+      "score": 77,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009/"
+    },
+    {
+      "id": "CONT_AWD_19AQMM27F0040_1900_47QTCA23D0076_4732",
+      "award_id": "19AQMM27F0040",
+      "company": "FRIENDS FROM THE CITY, LLC",
+      "uei": "RA62AG44CFZ8",
+      "description": "CONSULAR APPOINTMENT MANAGEMENT PLATFORM",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 1600000.0,
+      "award_date": "2026-11-18",
+      "start_date": "2026-11-18",
+      "end_date": "2027-11-17",
+      "naics": "541512",
+      "psc": "DA01",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "consular"
+      ],
+      "search_terms": [
+        "consular"
+      ],
+      "score": 77,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0040_1900_47QTCA23D0076_4732/"
+    },
+    {
+      "id": "CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900",
+      "award_id": "19GE5026F7025",
+      "company": "PRO-TELLIGENT, LLC",
+      "uei": "CB3GK7MZDYQ9",
+      "description": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 4205651.58,
+      "award_date": "2026-09-29",
+      "start_date": "2026-10-01",
+      "end_date": "2028-03-31",
+      "naics": "611430",
+      "psc": "R418",
+      "location": "ISRAEL",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "justice sector"
+      ],
+      "search_terms": [
+        "justice sector"
+      ],
+      "score": 77,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 10
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900/"
+    },
+    {
+      "id": "CONT_AWD_7571MN26C00029_7571_-NONE-_-NONE-",
+      "award_id": "7571MN26C00029",
+      "company": "OUR RESCUE",
+      "uei": "WGWWLXHYMFY5",
+      "description": "LEGAL SERVICES BRIDGE 2.0",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Office of the Assistant Secretary for Financial Resources",
+      "amount": 158124790.0,
+      "award_date": "2026-08-07",
+      "start_date": "2026-08-07",
+      "end_date": "2027-02-06",
+      "naics": "541110",
+      "psc": "R418",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "legal services"
+      ],
+      "search_terms": [
+        "legal services"
+      ],
+      "score": 76,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 12,
+        "recency": 8,
+        "remaining performance": 3
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00029_7571_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_70Z02326F75100003_7008_70Z02325A75100001_7008",
+      "award_id": "70Z02326F75100003",
+      "company": "SAILDRONE INC",
+      "uei": "DR4UE3MCD3K7",
+      "description": "CALL ORDER FOR NORTHEAST AND GREAT LAKES DISTRICTS MARITIME DOMAIN AWARENESS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Coast Guard",
+      "amount": 8518492.36,
+      "award_date": "2026-08-21",
+      "start_date": "2026-08-20",
+      "end_date": "2027-06-01",
+      "naics": "541519",
+      "psc": "DG11",
+      "location": "ALAMEDA, CA, UNITED STATES",
+      "categories": [
+        "Maritime law & security"
+      ],
+      "matched_terms": [
+        "maritime domain awareness"
+      ],
+      "search_terms": [
+        "maritime domain awareness"
+      ],
+      "score": 75,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Maritime legal frameworks, interagency procedures, UNCLOS and enforcement case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326F75100003_7008_70Z02325A75100001_7008/"
+    },
+    {
+      "id": "CONT_AWD_15PBJA26F00000007_1550_GS35F405DA_4732",
+      "award_id": "15PBJA26F00000007",
+      "company": "RMANTRA SOLUTIONS INC",
+      "uei": "NL7SZSQGJB77",
+      "description": "PUBLIC SAFETY OFFICER'S BENEFITS PROGRAM (PSOB) OUTREACH, CALL CENTER, AND PARALEGAL SUPPORT SERVICES",
+      "agency": "Department of Justice",
+      "subagency": "Office of Justice Programs",
+      "amount": 1722084.86,
+      "award_date": "2026-09-28",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541511",
+      "psc": "R408",
+      "location": "RESTON, VA, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "paralegal"
+      ],
+      "search_terms": [
+        "paralegal"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15PBJA26F00000007_1550_GS35F405DA_4732/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000187_7012_70CMSD26D00000002_7012",
+      "award_id": "70CMSD26FR0000187",
+      "company": "PEN-LINK, LTD",
+      "uei": "TRJ2YRVP4A26",
+      "description": "THIS AWARD PROVIDES ICE INTEL WITH PENLINK'S TANGLES AND WEBLOC LICENSES FOR OPEN-SOURCE INTELLIGENCE",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1870641.0,
+      "award_date": "2026-09-25",
+      "start_date": "2026-09-25",
+      "end_date": "2027-09-24",
+      "naics": "519290",
+      "psc": "DA10",
+      "location": "LINCOLN, NE, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "open source intelligence"
+      ],
+      "search_terms": [
+        "open source intelligence"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000187_7012_70CMSD26D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000185_7012_70CMSD26D00000002_7012",
+      "award_id": "70CMSD26FR0000185",
+      "company": "PEN-LINK, LTD",
+      "uei": "TRJ2YRVP4A26",
+      "description": "THIS AWARD PROVIDES ICE HOMELAND SECURITY TASK FORCE WITH PENLINK'S TANGELS AND WEBLOC LICENSES FOR OPEN-SOURCE INTELLIGENCE PLATFORM.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1630800.0,
+      "award_date": "2026-09-25",
+      "start_date": "2026-09-25",
+      "end_date": "2027-09-24",
+      "naics": "519290",
+      "psc": "DA10",
+      "location": "LINCOLN, NE, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "open source intelligence"
+      ],
+      "search_terms": [
+        "open source intelligence"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000185_7012_70CMSD26D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_70B02C26F00000925_7014_47QRAA18D00EF_4732",
+      "award_id": "70B02C26F00000925",
+      "company": "INFO GAIN CONSULTING LLC",
+      "uei": "GPV8EN61NBN6",
+      "description": "OSINT AND SCG SUPPORT SERVICES",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "amount": 4299932.42,
+      "award_date": "2026-09-24",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541611",
+      "psc": "R499",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "OSINT"
+      ],
+      "search_terms": [
+        "OSINT"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70B02C26F00000925_7014_47QRAA18D00EF_4732/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000181_7012_70CMSD26D00000002_7012",
+      "award_id": "70CMSD26FR0000181",
+      "company": "PEN-LINK, LTD",
+      "uei": "TRJ2YRVP4A26",
+      "description": "THIS AWARD PROVIDES ICE HOMELAND SECURITY TASK FORCE WITH PENLINK'S TANGELS AND WEBLOC LICENSES FOR OPEN-SOURCE INTELLIGENCE PLATFORM.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1630800.0,
+      "award_date": "2026-09-23",
+      "start_date": "2026-09-25",
+      "end_date": "2027-09-24",
+      "naics": "519290",
+      "psc": "DA10",
+      "location": "LINCOLN, NE, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "open source intelligence"
+      ],
+      "search_terms": [
+        "open source intelligence"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000181_7012_70CMSD26D00000002_7012/"
+    },
+    {
+      "id": "CONT_AWD_70CMSW26P00000050_7012_-NONE-_-NONE-",
+      "award_id": "70CMSW26P00000050",
+      "company": "DANA SAFETY SUPPLY, INC.",
+      "uei": "FDNXL5D5KUF3",
+      "description": "THIS AWARD PROCURES UPFIT SERVICES FOR 55 VEHICLES WHICH WILL BE UTILIZED IN VARIOUS DYNAMIC LAW ENFORCEMENT TRAINING COURSES FOR THE OFFICE OF FIREARMS AND TRAINING PROGRAMS (OFTP)",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1228937.0,
+      "award_date": "2026-08-25",
+      "start_date": "2026-08-25",
+      "end_date": "2027-02-24",
+      "naics": "336320",
+      "psc": "N025",
+      "location": "NICHOLASVILLE, KY, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "law enforcement training"
+      ],
+      "search_terms": [
+        "law enforcement training"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 3
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26P00000050_7012_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_70Z02326F74100004_7008_70RSAT22D00000001_7001",
+      "award_id": "70Z02326F74100004",
+      "company": "THE RAND CORPORATION",
+      "uei": "YY46Q97AEZA8",
+      "description": "TECHNICAL EXECUTION PLAN FOR MARITIME DOMAIN AWARENESS AND COMMAND CENTER OPERATIONS: SOUTHERN MARITIME BORDER",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Coast Guard",
+      "amount": 1599998.8,
+      "award_date": "2026-09-11",
+      "start_date": "2026-09-14",
+      "end_date": "2027-09-13",
+      "naics": "541720",
+      "psc": "B550",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Maritime law & security"
+      ],
+      "matched_terms": [
+        "maritime domain awareness"
+      ],
+      "search_terms": [
+        "maritime domain awareness"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Maritime legal frameworks, interagency procedures, UNCLOS and enforcement case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326F74100004_7008_70RSAT22D00000001_7001/"
+    },
+    {
+      "id": "CONT_AWD_FA489026F0120_9700_FA489023D0001_9700",
+      "award_id": "FA489026F0120",
+      "company": "NEXT EVOLUTION WATER SOLUTIONS, INC.",
+      "uei": "EH7NBA5CS6V4",
+      "description": "MARITIME SECURITY (MARSEC), TAIWAN UNMANNED AERIAL SYSTEM (UAS)",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 1443516.51,
+      "award_date": "2026-08-11",
+      "start_date": "2026-08-14",
+      "end_date": "2027-06-10",
+      "naics": "561210",
+      "psc": "1550",
+      "location": "DURHAM, NH, UNITED STATES",
+      "categories": [
+        "Maritime law & security"
+      ],
+      "matched_terms": [
+        "maritime security"
+      ],
+      "search_terms": [
+        "maritime security"
+      ],
+      "score": 70,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Maritime legal frameworks, interagency procedures, UNCLOS and enforcement case development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026F0120_9700_FA489023D0001_9700/"
+    },
+    {
+      "id": "CONT_AWD_70LGLY27FSSB00004_7015_47PA0425D0033_4740",
+      "award_id": "70LGLY27FSSB00004",
+      "company": "NEW MEXICO GAS COMPANY, INC",
+      "uei": "CLQFKDU3ZGM4",
+      "description": "UTILITY ENERGY SAVINS CONTRACT(UESC) - IT IS A UTILITY ENERGY SAVINGS CONTRACT (UESC) THAT WILL HAVE THE FOLLOWING CONSTRUCTION UPGRADES FOR FEDERAL LAW ENFORCEMENT TRAINING CENTER (FLETC), LOCATED IN ARTESIA, NM: CONTROLS UPGRADES, VRF UPGRADES TO H",
+      "agency": "Department of Homeland Security",
+      "subagency": "Federal Law Enforcement Training Center",
+      "amount": 11982058.0,
+      "award_date": "2026-12-14",
+      "start_date": "2026-12-14",
+      "end_date": "2028-08-31",
+      "naics": "221210",
+      "psc": "S111",
+      "location": "ARTESIA, NM, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "law enforcement training"
+      ],
+      "search_terms": [
+        "law enforcement training"
+      ],
+      "score": 59,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 0,
+        "value": 15,
+        "recency": 15,
+        "remaining performance": 10
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70LGLY27FSSB00004_7015_47PA0425D0033_4740/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26P00000140_7012_-NONE-_-NONE-",
+      "award_id": "70CMSD26P00000140",
+      "company": "SEARCHLIGHT CYBER LLC",
+      "uei": "W4SBVSNDCSQ6",
+      "description": "THE PURPOSE OF THIS ORDER IS TO SUPPORT THE DHS CYBER CRIMES CENTER THROUGH THE PROVISION OF SOFTWARE LICENSES AND ASSOCIATED SUPPORT SERVICES THAT PROVIDE ADVANCED DARK WEB INTELLIGENCE, MONITORING, ATTRIBUTION, AND INVESTIGATIVE ANALYSIS CAPABILITI",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 1690000.0,
+      "award_date": "2026-09-25",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "513210",
+      "psc": "DA10",
+      "location": "FAIRFAX, VA, UNITED STATES",
+      "categories": [
+        "Intelligence & investigations"
+      ],
+      "matched_terms": [
+        "investigative analysis"
+      ],
+      "search_terms": [
+        "investigative analysis"
+      ],
+      "score": 59,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 0,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26P00000140_7012_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000165_7012_NNG15SC82B_8000",
+      "award_id": "70CMSD26FR0000165",
+      "company": "NEW TECH SOLUTIONS, INC.",
+      "uei": "XK11LLUL61A7",
+      "description": "THIS AWARD PROCURES DIGITAL FORENSIC SOFTWARE LICENSES, WHICH SUPPORT HOMELAND SECURITY INVESTIGATIONS WITH LAWFUL EVIDENCE COLLECTION, ANALYSIS, AND INVESTIGATIVE SUPPORT CAPABILITIES.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 6085341.38,
+      "award_date": "2026-09-24",
+      "start_date": "2026-09-28",
+      "end_date": "2027-09-27",
+      "naics": "541519",
+      "psc": "7A21",
+      "location": "FAIRFAX, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics",
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "digital forensic",
+        "investigative support"
+      ],
+      "search_terms": [
+        "digital forensic",
+        "digital forensics",
+        "investigative support"
+      ],
+      "score": 59,
+      "score_breakdown": {
+        "scope evidence": 43,
+        "service signal": 0,
+        "value": 15,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation. Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000165_7012_NNG15SC82B_8000/"
+    },
+    {
+      "id": "CONT_AWD_70CMSD26FR0000164_7012_NNG15SD02B_8000",
+      "award_id": "70CMSD26FR0000164",
+      "company": "PANAMERICA COMPUTERS, INC.",
+      "uei": "DPQEDJ6CXZM5",
+      "description": "THIS AWARD PROCURES DIGITAL FORENSIC SOFTWARE LICENSES, WHICH SUPPORT HOMELAND SECURITY INVESTIGATIONS WITH PROCESSING, ANALYZING, AND MANAGING DIGITAL EVIDENCE DURING CRIMINAL INVESTIGATIONS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "amount": 3414608.07,
+      "award_date": "2026-09-23",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541519",
+      "psc": "7A21",
+      "location": "FAIRFAX, VA, UNITED STATES",
+      "categories": [
+        "Digital evidence & forensics"
+      ],
+      "matched_terms": [
+        "digital evidence",
+        "digital forensic"
+      ],
+      "search_terms": [
+        "criminal investigation",
+        "digital evidence",
+        "digital forensic",
+        "digital forensics"
+      ],
+      "score": 59,
+      "score_breakdown": {
+        "scope evidence": 43,
+        "service signal": 0,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 7
+      },
+      "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000164_7012_NNG15SD02B_8000/"
+    },
+    {
+      "id": "CONT_AWD_FA489026F0133_9700_FA489023D0008_9700",
+      "award_id": "FA489026F0133",
+      "company": "NATIVE AMERICAN PRIDE CONSTRUCTORS, LLC",
+      "uei": "NYL6AQKUTJ83",
+      "description": "PACOM FY25 MARITIME SECURITY (MARSEC) AIR - PALAU II EQUIPMENT AND ACCESSORIES PROCUREMENT",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 1467424.0,
+      "award_date": "2026-09-02",
+      "start_date": "2026-09-04",
+      "end_date": "2029-04-27",
+      "naics": "561210",
+      "psc": "4210",
+      "location": "LARGO, FL, UNITED STATES",
+      "categories": [
+        "Maritime law & security"
+      ],
+      "matched_terms": [
+        "maritime security"
+      ],
+      "search_terms": [
+        "maritime security"
+      ],
+      "score": 58,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 0,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 10
+      },
+      "pitch": "Maritime legal frameworks, interagency procedures, UNCLOS and enforcement case development.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA489026F0133_9700_FA489023D0008_9700/"
+    },
+    {
+      "id": "CONT_AWD_70B01C26F00000552_7014_47QRAA18D00FU_4732",
+      "award_id": "70B01C26F00000552",
+      "company": "JOHN J. YIM & ASSOCIATES, LLC",
+      "uei": "G2PCXNTLPJM4",
+      "description": "TASK ORDER AWARD FOR PARALEGAL SUPPORT SERVICES TO SUPPORT THE BORDER WALL CONSTRUCTION PROJECTS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "amount": 1499492.8,
+      "award_date": "2026-07-17",
+      "start_date": "2026-07-17",
+      "end_date": "2027-07-16",
+      "naics": "541110",
+      "psc": "R418",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "paralegal"
+      ],
+      "search_terms": [
+        "paralegal"
+      ],
+      "score": 55,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 0,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000552_7014_47QRAA18D00FU_4732/"
+    }
+  ]
+}
