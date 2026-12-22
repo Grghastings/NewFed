@@ -1,15 +1,66 @@
 {
   "meta": {
-    "updated_at": "2026-12-21T20:19:16.546937+00:00",
-    "start": "2026-06-24",
-    "end": "2026-12-21",
+    "updated_at": "2026-12-22T18:01:44.690496+00:00",
+    "start": "2026-06-25",
+    "end": "2026-12-22",
     "minimum": 1000000,
     "queries": 140,
-    "raw_awards": 1159,
+    "raw_awards": 1158,
     "capped_queries": [],
     "method": "Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days."
   },
   "awards": [
+    {
+      "id": "CONT_AWD_19AQMM27F0071_1900_47QSMA19D08PL_4732",
+      "award_id": "19AQMM27F0071",
+      "company": "DELOITTE FINANCIAL ADVISORY SERVICES LLP",
+      "uei": "XGEYUR1V3F75",
+      "description": "LITIGATION SUPPORT SERVICES",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 6224108.96,
+      "award_date": "2026-11-30",
+      "start_date": "2026-11-30",
+      "end_date": "2027-11-29",
+      "naics": "541611",
+      "psc": "R418",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "litigation support"
+      ],
+      "search_terms": [
+        "litigation support",
+        "management consulting"
+      ],
+      "score": 90,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 15,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0071_1900_47QSMA19D08PL_4732/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Not Designated a Small Business",
+        "Partnership or Limited Liability Partnership",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "DELOITTE LLP",
+      "potential_value": 19092178.98,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
     {
       "id": "CONT_AWD_19AQMM26F7119_1900_19AQMM19A0280_1900",
       "award_id": "19AQMM26F7119",
@@ -152,7 +203,20 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners. Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F1098_1406_140D0424D0040_1406/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "WALTER R MCDONALD & ASSOCIATES, INC.",
+      "potential_value": 3375901.3,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_140D0427C0152_1406_-NONE-_-NONE-",
@@ -241,7 +305,23 @@
       "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26F80124_7571_NNG15SD26B_8000/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Limited Liability Corporation",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "THUNDERCAT TECHNOLOGY  LLC",
+      "potential_value": 31582410.0,
+      "set_aside": "SERVICE DISABLED VETERAN OWNED SMALL BUSINESS SET-ASIDE",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RCSJ26FR0000055_7001_47QRCA24DW109_4732",
@@ -279,7 +359,28 @@
       "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000055_7001_47QRCA24DW109_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Economically Disadvantaged Women Owned Small Business",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "ATTAINX INC.",
+      "potential_value": 15058542.06,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70T01026F7670N012_7013_70T01021D7670N001_7013",
@@ -618,7 +719,20 @@
       "pitch": "Evidentiary review, authentication, chain of custody, examination reporting and expert witness preparation.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000063_1501_15JPSS20D00000035_1501/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "AMENTUM HOLDINGS INC.",
+      "potential_value": 1000000.0,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_15JPSS27F00000032_1501_15JPSS20D00000035_1501",
@@ -834,7 +948,24 @@
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_FA890326F0072_9700_FA890325D0014_9700/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Alaskan Native Corporation Owned Firm",
+        "Category Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Native American Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "AHTNA, INCORPORATED",
+      "potential_value": 8979992.66,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70FA6027F00000001_7022_70FA6025D00000003_7022",
@@ -921,7 +1052,21 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000049_7001_70RDA125A00000003_7001/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "A4SAFE INC.",
+      "potential_value": 3669312.92,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732",
@@ -958,7 +1103,79 @@
       "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Tax Exempt",
+        "Nonprofit Organization",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "NOBLIS, INC.",
+      "potential_value": 5387680.62,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_W9128F26FA201_9700_W9128F25DA015_9700",
+      "award_id": "W9128F26FA201",
+      "company": "ONEIDA ENVIRONMENTAL, LLC",
+      "uei": "FKSYFWA3HXW4",
+      "description": "RCRA SUPPORT FOR ENVIRONMENTAL REGULATORY COMPLIANCE, STRATEGIC PLANNING, FACILITY TRANSITION OPERATIONS, AND TECHNICAL ASSISTANCE TO EVALUATE, MODIFY, AND CLOSE OUT THE CMA RCRA PERMIT AND COMPLIANCE ORDER AT THE FORMER PUEBLO CHEMICAL DEPOT.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 2765928.0,
+      "award_date": "2026-09-22",
+      "start_date": "2026-09-23",
+      "end_date": "2027-09-22",
+      "naics": "562910",
+      "psc": "F108",
+      "location": "PUEBLO, CO, UNITED STATES",
+      "categories": [
+        "Program delivery & advisory"
+      ],
+      "matched_terms": [
+        "strategic planning",
+        "technical assistance"
+      ],
+      "search_terms": [
+        "strategic planning",
+        "technical assistance"
+      ],
+      "score": 79,
+      "score_breakdown": {
+        "scope evidence": 39,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W9128F26FA201_9700_W9128F25DA015_9700/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Native American Owned Business",
+        "Partnership or Limited Liability Partnership",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Tribally Owned Firm",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "ONEIDA NATION",
+      "potential_value": 2765928.0,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_19FS1A26C0060_1900_-NONE-_-NONE-",
@@ -995,7 +1212,21 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_19FS1A26C0060_1900_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "SYSTEMS PLUS, INC.",
+      "potential_value": 9340952.75,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT INCLUDED - NO SUBCONTRACTING POSSIBILITIES",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_HS002126PE006_9700_-NONE-_-NONE-",
@@ -1145,7 +1376,27 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_19FS1A26F0017_1900_19FS1A23D7000_1900/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Hispanic American Owned Business",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "KENT CAMPA & KATE INC",
+      "potential_value": 7946251.34,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_FA701426C0026_9700_-NONE-_-NONE-",
@@ -1470,7 +1721,20 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00012_7571_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "ICF INTERNATIONAL, INC.",
+      "potential_value": 10358827.6,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_7571MN26C00019_7571_-NONE-_-NONE-",
@@ -1508,7 +1772,24 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00019_7571_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Asian Pacific American Owned Business",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business",
+        "Woman Owned Business"
+      ],
+      "parent_company": "STG INTERNATIONAL, INC.",
+      "potential_value": 14430481.6,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "COMMERCIAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_7571MN26C00016_7571_-NONE-_-NONE-",
@@ -1622,79 +1903,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00018_7571_-NONE-_-NONE-/"
     },
     {
-      "id": "CONT_AWD_FA822426F0045_9700_47QTCA22D004W_4732",
-      "award_id": "FA822426F0045",
-      "company": "SYSTEMS IMPLEMENTERS INC",
-      "uei": "DETQL3GNQLS7",
-      "description": "THE PURPOSE OF THIS REQUIREMENT IS TO PROVIDE FOLLOW-ON SUSTAINMENT AND TRAINING SERVICES FOR THE MABSM APPLICATION. THIS TASK ORDER SHALL SERVE AS THE SUSTAINMENT HUB TO PROVIDE MANAGEMENT CONTINUITY ACROSS THE ENTIRE APPLICATION.",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Air Force",
-      "amount": 7470094.6,
-      "award_date": "2026-06-24",
-      "start_date": "2026-07-10",
-      "end_date": "2027-07-09",
-      "naics": "541511",
-      "psc": "DA01",
-      "location": "HILL AFB, UT, UNITED STATES",
-      "categories": [
-        "Training & exercise delivery"
-      ],
-      "matched_terms": [
-        "training services"
-      ],
-      "search_terms": [
-        "training services"
-      ],
-      "score": 79,
-      "score_breakdown": {
-        "scope evidence": 34,
-        "service signal": 15,
-        "value": 15,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA822426F0045_9700_47QTCA22D004W_4732/",
-      "detail_status": "Unavailable"
-    },
-    {
-      "id": "CONT_AWD_FA822426F0046_9700_47QTCA22D004W_4732",
-      "award_id": "FA822426F0046",
-      "company": "SYSTEMS IMPLEMENTERS INC",
-      "uei": "DETQL3GNQLS7",
-      "description": "THE PURPOSE OF THIS TASK ORDER IS TO PROVIDE FOLLOW-ON SUSTAINMENT AND TRAINING SERVICES FOR THE COMMODITIES, ELECTRONICS, MISSILES AND PROPULSION (CEMP) MODULE OF THE MABSM APPLICATION",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Air Force",
-      "amount": 6026836.8,
-      "award_date": "2026-06-24",
-      "start_date": "2026-07-10",
-      "end_date": "2027-07-09",
-      "naics": "541511",
-      "psc": "DA01",
-      "location": "HILL AFB, UT, UNITED STATES",
-      "categories": [
-        "Training & exercise delivery"
-      ],
-      "matched_terms": [
-        "training services"
-      ],
-      "search_terms": [
-        "training services"
-      ],
-      "score": 79,
-      "score_breakdown": {
-        "scope evidence": 34,
-        "service signal": 15,
-        "value": 15,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA822426F0046_9700_47QTCA22D004W_4732/"
-    },
-    {
       "id": "CONT_AWD_70RCSJ26FR0000046_7001_47QRCA25DU144_4732",
       "award_id": "70RCSJ26FR0000046",
       "company": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
@@ -1766,7 +1974,24 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70T04026F7503N007_7013_70T05024A7503N002_7013/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "RELI GROUP INC",
+      "potential_value": 22962524.52,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_36C10X26N0205_3600_36C10X25D0020_3600",
@@ -1858,7 +2083,26 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19005_7524_75F40125A00011_7524/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "A P VENTURES, LLC",
+      "potential_value": 9935054.41,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RCSJ26FC0000015_7001_70RCSJ24A00000024_7001",
@@ -1946,7 +2190,20 @@
       "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70T03026F7667N095_7013_47QTCA21D001Y_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "GOVCIO, LLC",
+      "potential_value": 237601843.0,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_75S20326F42002_7522_75S20322D00059_7522",
@@ -1983,7 +2240,22 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_75S20326F42002_7522_75S20322D00059_7522/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "POLICY RESEARCH ASSOCIATES, INC.",
+      "potential_value": 9525633.0,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RCSJ26FR0000044_7001_GS00F115DA_4732",
@@ -2021,7 +2293,21 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000044_7001_GS00F115DA_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "DYNAMIS, INC.",
+      "potential_value": 24964991.14,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_7571MN26F80122_7571_47QTCA18D00KV_4732",
@@ -2058,7 +2344,24 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26F80122_7571_47QTCA18D00KV_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "THE MANHATTAN STRATEGY GROUP LLC",
+      "potential_value": 11315924.0,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_140D0426F1170_1406_140D0425D0050_1406",
@@ -2095,7 +2398,25 @@
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F1170_1406_140D0425D0050_1406/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "NUVITEK LLC",
+      "potential_value": 2207892.6,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_FA300226F0123_9700_FA300225D0006_9700",
@@ -2362,7 +2683,23 @@
       "pitch": "Security-sector legal advisory, international law, policy and operational legal training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_FA300226C0008_9700_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Partnership or Limited Liability Partnership",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "INFLOWLOGISTICS, LLC",
+      "potential_value": 3919233.8,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_89303026FGC400023_8900_89303026DGC000012_8900",
@@ -2399,7 +2736,26 @@
       "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_89303026FGC400023_8900_89303026DGC000012_8900/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "WITS SOLUTIONS INC.",
+      "potential_value": 1000000.0,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_9523ZY26F0041_9507_47QSMA19D08PL_4732",
@@ -2436,21 +2792,7 @@
       },
       "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_9523ZY26F0041_9507_47QSMA19D08PL_4732/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Category Business",
-        "Not Designated a Small Business",
-        "Partnership or Limited Liability Partnership",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "DELOITTE LLP",
-      "potential_value": 33861967.44,
-      "set_aside": null,
-      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_9523ZY26F0041_9507_47QSMA19D08PL_4732/"
     },
     {
       "id": "CONT_AWD_2099AC26F00005_2099_47QTCA24D00AA_4732",
@@ -2613,43 +2955,26 @@
       "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_HT942626CE012_9700_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
-    },
-    {
-      "id": "CONT_AWD_70CMSD26FR0000053_7012_70CMSD23D00000002_7012",
-      "award_id": "70CMSD26FR0000053",
-      "company": "GUIDEHOUSE INC.",
-      "uei": "N9NJK877QJK9",
-      "description": "THIS TASK ORDER SUPPORTS HOMELAND SECURITY INVESTIGATIONS, ASSET FORFEITURE UNIT, BY PROVIDING FINANCIAL FORENSIC SUPPORT SERVICES SUPPORTING SYSTEM DEVELOPMENT-DIGITIZATION INITIATIVE OF THE REVERSE ASSET SHARING PROCESS.",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Immigration and Customs Enforcement",
-      "amount": 1034504.81,
-      "award_date": "2026-06-24",
-      "start_date": "2026-06-29",
-      "end_date": "2027-06-28",
-      "naics": "541219",
-      "psc": "R703",
-      "location": "ARLINGTON, VA, UNITED STATES",
-      "categories": [
-        "Financial crime & sanctions"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
       ],
-      "matched_terms": [
-        "financial forensic"
-      ],
-      "search_terms": [
-        "financial forensic"
-      ],
-      "score": 78,
-      "score_breakdown": {
-        "scope evidence": 38,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "AML/CFT legal frameworks, financial investigations, sanctions analysis and prosecutorial case development.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000053_7012_70CMSD23D00000002_7012/"
+      "parent_company": "TELSPACE SOLUTIONS, LLC",
+      "potential_value": 4500000.0,
+      "set_aside": "8(A) SOLE SOURCE",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009",
@@ -2737,7 +3062,28 @@
       "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0040_1900_47QTCA23D0076_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Black American Owned Business",
+        "Category Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Partnership or Limited Liability Partnership",
+        "Self-Certified Small Disadvantaged Business",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "FRIENDS FROM THE CITY, LLC",
+      "potential_value": 24908163.0,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900",
@@ -2825,7 +3171,20 @@
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_FA890326F0070_9700_FA890325D0002_9700/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "AECOM TECHNICAL SERVICES, INC.",
+      "potential_value": 3070931.0,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W9126G26FA312_9700_47QRCA25DA399_4732",
@@ -2862,7 +3221,26 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W9126G26FA312_9700_47QRCA25DA399_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Joint Venture Economically Disadvantaged Women Owned Small Business",
+        "Limited Liability Corporation",
+        "SBA Certified 8 a Joint Venture",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Woman Owned Business"
+      ],
+      "parent_company": "Q&AGEISS LLC",
+      "potential_value": 4376376.73,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W9126G26FA314_9700_47QRCA25DA399_4732",
@@ -2936,7 +3314,21 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_12319826F5001_12F2_12319821A0017_12F2/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "HUBZone Firm",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "THE LEONARD RESOURCE GROUP INC",
+      "potential_value": 2582386.85,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_69319526F10028N_6955_69319525A000006_6955",
@@ -3088,7 +3480,20 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_86615527F00005_8600_GS00F275CA_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Not Designated a Small Business",
+        "Partnership or Limited Liability Partnership",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "KPMG LLP",
+      "potential_value": 8352221.35,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70B01C26F00000796_7014_47QRCA25DSA44_4732",
@@ -3231,7 +3636,25 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70T04026F7672N011_7013_47QRAA23D005F_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "VINFINITIES CORP.",
+      "potential_value": 29651585.6,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70B04C26F00000357_7014_47QTCK18D0031_4732",
@@ -3268,7 +3691,20 @@
       "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70B04C26F00000357_7014_47QTCK18D0031_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "CARLYLE HOLDING CORP",
+      "potential_value": 306913110.0,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700",
@@ -3358,7 +3794,20 @@
       "pitch": "Maritime legal frameworks, interagency procedures, UNCLOS and enforcement case development.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326F75100003_7008_70Z02325A75100001_7008/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "SAILDRONE INC",
+      "potential_value": 8518492.36,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_FA862126CB006_9700_-NONE-_-NONE-",
@@ -3447,7 +3896,27 @@
       "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_15PBJA26F00000007_1550_GS35F405DA_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "RMANTRA SOLUTIONS INC",
+      "potential_value": 8941487.1,
+      "set_aside": "8A COMPETED",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70CMSD26FR0000187_7012_70CMSD26D00000002_7012",
@@ -3571,7 +4040,25 @@
       "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70B02C26F00000925_7014_47QRAA18D00EF_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Black American Owned Business",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "INFO GAIN CONSULTING LLC",
+      "potential_value": 22828925.2,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70CMSD26FR0000181_7012_70CMSD26D00000002_7012",
@@ -3610,6 +4097,54 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000181_7012_70CMSD26D00000002_7012/"
     },
     {
+      "id": "CONT_AWD_W91QVN26FA691_9700_W91QVN26DA025_9700",
+      "award_id": "W91QVN26FA691",
+      "company": "KJ TECH CO.,LTD",
+      "uei": "TCJFMPFR9GP1",
+      "description": "INSTALL, CONFIGURE, PROVIDE MAINTENANCE, REPAIR AND TRAINING SERVICES FOR AN ELECTRONIC SECURITY SYSTEM (ESS) TO INCLUDE ACCESS CONTROL SYSTEM (ACS) AND CLOSED CIRCUIT TELEVISION SYSTEM (CCTV) FOR OUTLYING HOSPITAL CLINICS (OHCS)",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 2359240.81,
+      "award_date": "2026-09-22",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "561621",
+      "psc": "J063",
+      "location": "KOREA, SOUTH",
+      "categories": [
+        "Training & exercise delivery"
+      ],
+      "matched_terms": [
+        "training services"
+      ],
+      "search_terms": [
+        "training services"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W91QVN26FA691_9700_W91QVN26DA025_9700/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business"
+      ],
+      "parent_company": "KJ TECH CO.,LTD",
+      "potential_value": 2359240.81,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
       "id": "CONT_AWD_N0003026C4501_9700_-NONE-_-NONE-",
       "award_id": "N0003026C4501",
       "company": "CHICKASAW ALLIANCE GROUP, LLC",
@@ -3644,7 +4179,27 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_N0003026C4501_9700_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "American Indian Owned Business",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Native American Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Tribally Owned Firm",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "CHICKASAW ALLIANCE GROUP, LLC",
+      "potential_value": 5586873.6,
+      "set_aside": "8(A) SOLE SOURCE",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W9127826FA296_9700_W9127826DA071_9700",
@@ -3681,7 +4236,22 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W9127826FA296_9700_W9127826DA071_9700/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Minority Owned Business",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "PLATEAU SOFTWARE, INC.",
+      "potential_value": 4785603.34,
+      "set_aside": null,
+      "subcontracting_plan": "DOD COMPREHENSIVE SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70FA6026F00000049_7022_GS02Q16DCR0078_4732",
@@ -3773,7 +4343,20 @@
       "pitch": "Security-sector legal advisory, international law, policy and operational legal training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W912CL26CA006_9700_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Foreign-Owned and U.S.-Incorporated Business",
+        "Not Designated a Small Business",
+        "Partnership or Limited Liability Partnership",
+        "Special Designations"
+      ],
+      "parent_company": "ISOBOX INC",
+      "potential_value": 3988300.0,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70SBUR26F00000284_7003_47QTCA19D00AQ_4732",
@@ -3920,7 +4503,20 @@
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA226FR0000058_7001_GS00F046CA_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "AMENTUM HOLDINGS INC.",
+      "potential_value": 23710400.0,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_N0018926CW032_9700_-NONE-_-NONE-",
@@ -3958,7 +4554,27 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_N0018926CW032_9700_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Hispanic American Owned Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "SBA Certified 8 a Joint Venture",
+        "Self-Certified Small Disadvantaged Business",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "PURDY GROUP LLC",
+      "potential_value": 14893848.48,
+      "set_aside": "8A COMPETED",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_19FS1A26F0019_1900_19FS1A21D0002_1900",
@@ -3995,7 +4611,26 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_19FS1A26F0019_1900_19FS1A21D0002_1900/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "American Indian Owned Business",
+        "Category Business",
+        "Corporate Entity Tax Exempt",
+        "HUBZone Firm",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Tribally Owned Firm",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "HO-CHUNK, INC.",
+      "potential_value": 4731295.9,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_FA882126CB005_9700_-NONE-_-NONE-",
@@ -4248,7 +4883,20 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_2099CF26F00020_2099_20341221A00001_2036/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Not Designated a Small Business",
+        "Partnership or Limited Liability Partnership",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "DELOITTE LLP",
+      "potential_value": 1129970.16,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 1,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W912CL26FA027_9700_N0002325D0078_9700",
@@ -4336,7 +4984,20 @@
       "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26P00000050_7012_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "DANA SAFETY SUPPLY, INC.",
+      "potential_value": 1228937.0,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70B02C26F00000526_7014_70B02C26D00000035_7014",
@@ -4373,7 +5034,20 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70B02C26F00000526_7014_70B02C26D00000035_7014/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "FLIGHTSAFETY INTERNATIONAL INC",
+      "potential_value": 6349210.0,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_36C24526N0788_3600_36C24522D0063_3600",
@@ -4575,7 +5249,21 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00001_7529_75N98026A00029_7529/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Tax Exempt",
+        "Nonprofit Organization",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "NATIONAL OPINION RESEARCH CENTER",
+      "potential_value": 6342315.0,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RDA126FC0000027_7001_70RDA125A00000002_7001",
@@ -4612,7 +5300,25 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000027_7001_70RDA125A00000002_7001/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Partnership or Limited Liability Partnership",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "AEEC, LLC",
+      "potential_value": 1708869.0,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_140D0426F0759_1406_GS23F016AA_4732",
@@ -4996,7 +5702,23 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00011_7571_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Educational Institution",
+        "Government",
+        "Higher Education",
+        "U.S. National Government",
+        "Not Designated a Small Business",
+        "Higher Education (Public)",
+        "U.S. Regional/State Government"
+      ],
+      "parent_company": "MASSACHUSETTS UNIVERSITY OF",
+      "potential_value": 9769963.71,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_FA701426F0168_9700_FA701425D0009_9700",
@@ -5033,7 +5755,21 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_FA701426F0168_9700_FA701425D0009_9700/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Manufacturer of Goods",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "NORTHROP GRUMMAN CORPORATION",
+      "potential_value": 3935559.72,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_7571MN26C00017_7571_-NONE-_-NONE-",
@@ -5071,7 +5807,21 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26C00017_7571_-NONE-_-NONE-/",
-      "detail_status": "Unavailable"
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Tax Exempt",
+        "Nonprofit Organization",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "FAMILY HEALTH INTERNATIONAL",
+      "potential_value": 10024271.34,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_W9126026FA003_9700_47QRCA25DW007_4732",
@@ -5108,7 +5858,26 @@
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W9126026FA003_9700_47QRCA25DW007_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "8(a) Program Participant",
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Economically Disadvantaged Women Owned Small Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "KODA TECHNOLOGIES INC",
+      "potential_value": 34207164.0,
+      "set_aside": "WOMEN OWNED SMALL BUSINESS",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_7571MN26C00021_7571_-NONE-_-NONE-",
@@ -5308,7 +6077,22 @@
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_13TECH27F0002_1323_13TECH27A0001_1323/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Partnership or Limited Liability Partnership",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "TRUE ZERO TECHNOLOGIES, LLC",
+      "potential_value": 8551965.89,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_140D0427F1226_1406_140D0424A0023_1406",
@@ -5382,43 +6166,22 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0029_4732_GS23F058AA_4732/",
-      "detail_status": "Unavailable"
-    },
-    {
-      "id": "CONT_AWD_2099CF27F00006_2001_20341221A00001_2036",
-      "award_id": "2099CF27F00006",
-      "company": "DELOITTE & TOUCHE LLP",
-      "uei": "F9KSDU7L9VP6",
-      "description": "CYBERSECURITY AND INFORMATION ASSURANCE",
-      "agency": "Department of the Treasury",
-      "subagency": "Departmental Offices",
-      "amount": 1313076.56,
-      "award_date": "2026-11-06",
-      "start_date": "2026-11-08",
-      "end_date": "2027-05-07",
-      "naics": "541519",
-      "psc": "DF01",
-      "location": "ARLINGTON, VA, UNITED STATES",
-      "categories": [
-        "Technology, data & due diligence"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
       ],
-      "matched_terms": [
-        "information assurance"
-      ],
-      "search_terms": [
-        "information assurance"
-      ],
-      "score": 73,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 15,
-        "remaining performance": 7
-      },
-      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_2099CF27F00006_2001_20341221A00001_2036/"
+      "parent_company": "PLANATE MANAGEMENT GROUP LLC",
+      "potential_value": 3700470.97,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RCSJ26FR0000052_7001_47QRCA24DW280_4732",
@@ -5455,7 +6218,23 @@
       "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000052_7001_47QRCA24DW280_4732/",
-      "detail_status": "Unavailable"
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "LMD AGENCY, INC.",
+      "potential_value": 19355600.72,
+      "set_aside": "WOMEN OWNED SMALL BUSINESS",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_70RCSJ26FC0000037_7001_70RCSJ25A00000024_7001",
@@ -5527,26 +6306,43 @@
       },
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_50310226F0143_5000_47QTCA24D001B_4732/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "8(a) Program Participant",
-        "Category Business",
-        "Limited Liability Corporation",
-        "Minority Owned Business",
-        "Partnership or Limited Liability Partnership",
-        "Self-Certified Small Disadvantaged Business",
-        "Small Business",
-        "Special Designations",
-        "Indian (Subcontinent) American Owned Business",
-        "U.S.-Owned Business"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_50310226F0143_5000_47QTCA24D001B_4732/"
+    },
+    {
+      "id": "CONT_AWD_HT001126CE030_9700_-NONE-_-NONE-",
+      "award_id": "HT001126CE030",
+      "company": "SENECA FEDERAL HEALTH LLC",
+      "uei": "YBWEEGQ4HHS3",
+      "description": "DIRECT CARE FINANCIAL MANAGEMENT DIVISION (DCFM) FINANCIAL AND PROGRAM MANAGEMENT SUPPORT SERVICES",
+      "agency": "Department of Defense",
+      "subagency": "Defense Health Agency",
+      "amount": 25912825.72,
+      "award_date": "2026-09-22",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541219",
+      "psc": "R710",
+      "location": "FALLS CHURCH, VA, UNITED STATES",
+      "categories": [
+        "Program delivery & advisory"
       ],
-      "parent_company": "CREATIVE DEVELOPMENT GROUP, LLC",
-      "potential_value": 9776282.12,
-      "set_aside": "8A COMPETED",
-      "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
+      "matched_terms": [
+        "program management support"
+      ],
+      "search_terms": [
+        "program management support"
+      ],
+      "score": 71,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HT001126CE030_9700_-NONE-_-NONE-/"
     },
     {
       "id": "CONT_AWD_FA860426FB443_9700_FA860426DB010_9700",
@@ -6239,40 +7035,40 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_47QFCA26F0024_4732_47QTCK18D0003_4732/"
     },
     {
-      "id": "CONT_AWD_FA813426FB082_9700_FA813426DB003_9700",
-      "award_id": "FA813426FB082",
-      "company": "STRATEGIC MISSION SYSTEMS, LLC",
-      "uei": "F24GCKML54R6",
-      "description": "E-4B NATIONAL NUCLEAR COMMUNICATIONS SUPPORT SERVICES BASE YEAR",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Air Force",
-      "amount": 25366448.58,
-      "award_date": "2026-06-24",
-      "start_date": "2026-06-25",
-      "end_date": "2027-06-24",
-      "naics": "336413",
-      "psc": "K016",
-      "location": "OKLAHOMA CITY, OK, UNITED STATES",
+      "id": "CONT_AWD_2099CF27F00006_2001_20341221A00001_2036",
+      "award_id": "2099CF27F00006",
+      "company": "DELOITTE & TOUCHE LLP",
+      "uei": "F9KSDU7L9VP6",
+      "description": "CYBERSECURITY AND INFORMATION ASSURANCE",
+      "agency": "Department of the Treasury",
+      "subagency": "Departmental Offices",
+      "amount": 1313076.56,
+      "award_date": "2026-11-06",
+      "start_date": "2026-11-08",
+      "end_date": "2027-05-07",
+      "naics": "541519",
+      "psc": "DF01",
+      "location": "ARLINGTON, VA, UNITED STATES",
       "categories": [
-        "Strategic communications & engagement"
+        "Technology, data & due diligence"
       ],
       "matched_terms": [
-        "communications support"
+        "information assurance"
       ],
       "search_terms": [
-        "communications support"
+        "information assurance"
       ],
-      "score": 71,
+      "score": 70,
       "score_breakdown": {
         "scope evidence": 26,
         "service signal": 15,
-        "value": 15,
-        "recency": 8,
+        "value": 10,
+        "recency": 12,
         "remaining performance": 7
       },
-      "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
+      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA813426FB082_9700_FA813426DB003_9700/"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2099CF27F00006_2001_20341221A00001_2036/"
     },
     {
       "id": "CONT_AWD_2031ZA27F00001_2041_GS02Q16DCR0105_4732",
@@ -7518,7 +8314,7 @@
       "description": "CONTINUED SERVICES FOR THE DEVELOPMENT, TESTING, DEPLOYMENT AND SUSTAINMENT OF THE JOINT PLANNING AND EXECUTION SYSTEM",
       "agency": "Department of Defense",
       "subagency": "Defense Information Systems Agency",
-      "amount": 6477257.35,
+      "amount": 6619429.76,
       "award_date": "2026-08-26",
       "start_date": "2026-08-28",
       "end_date": "2027-02-28",
