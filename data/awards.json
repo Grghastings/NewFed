@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated_at": "2026-12-28T21:34:32.170728+00:00",
-    "start": "2026-07-01",
-    "end": "2026-12-28",
+    "updated_at": "2026-12-29T18:56:28.730407+00:00",
+    "start": "2026-07-02",
+    "end": "2026-12-29",
     "minimum": 1000000,
     "queries": 140,
     "raw_awards": 1161,
@@ -625,111 +625,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000032_1501_15JPSS20D00000035_1501/"
     },
     {
-      "id": "CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732",
-      "award_id": "70B04C26F00001107",
-      "company": "CONTACT GOVERNMENT SERVICES LLC",
-      "uei": "H2GERTM5PNH3",
-      "description": "LEGAL STAFFING SUPPORT AND EDISCOVERY SERVICES",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Customs and Border Protection",
-      "amount": 4969662.43,
-      "award_date": "2026-09-29",
-      "start_date": "2026-09-30",
-      "end_date": "2027-04-14",
-      "naics": "541611",
-      "psc": "R499",
-      "location": "ASHBURN, VA, UNITED STATES",
-      "categories": [
-        "Federal legal & consular"
-      ],
-      "matched_terms": [
-        "legal staffing"
-      ],
-      "search_terms": [
-        "legal staffing",
-        "management consulting"
-      ],
-      "score": 82,
-      "score_breakdown": {
-        "scope evidence": 38,
-        "service signal": 15,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 7
-      },
-      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Small Business",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "CONTACT GOVERNMENT SERVICES LLC",
-      "potential_value": 9222054.0,
-      "set_aside": null,
-      "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012",
-      "award_id": "70RDA126FC0000055",
-      "company": "ADC LTD NM",
-      "uei": "NNK9K1JVKNU1",
-      "description": "DHS BACKGROUND INVESTIGATIVE SERVICES",
-      "agency": "Department of Homeland Security",
-      "subagency": "Office of Procurement Operations",
-      "amount": 2499950.0,
-      "award_date": "2026-09-29",
-      "start_date": "2026-09-29",
-      "end_date": "2027-03-28",
-      "naics": "561612",
-      "psc": "R615",
-      "location": "WASHINGTON, DC, UNITED STATES",
-      "categories": [
-        "Justice & law enforcement"
-      ],
-      "matched_terms": [
-        "investigative services"
-      ],
-      "search_terms": [
-        "investigative services"
-      ],
-      "score": 82,
-      "score_breakdown": {
-        "scope evidence": 38,
-        "service signal": 15,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 7
-      },
-      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Hispanic American Owned Business",
-        "Minority Owned Business",
-        "Small Business",
-        "Special Designations",
-        "Subchapter S Corporation",
-        "U.S.-Owned Business",
-        "Woman Owned Business"
-      ],
-      "parent_company": "ADC LTD NM",
-      "potential_value": 3052007.0,
-      "set_aside": null,
-      "subcontracting_plan": null,
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
       "id": "CONT_AWD_W912CH26FA226_9700_W912CH26DA074_9700",
       "award_id": "W912CH26FA226",
       "company": "SRCTEC, LLC",
@@ -1196,6 +1091,57 @@
       "potential_value": 5387680.62,
       "set_aside": null,
       "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_W912CH26CA116_9700_-NONE-_-NONE-",
+      "award_id": "W912CH26CA116",
+      "company": "OWT GLOBAL, LIMITED LIABILITY COMPANY",
+      "uei": "MKATF2X8D3X8",
+      "description": "JIATF 401 SEEKS MOBILE TRAINING TEAM (MTT) SERVICES FOR C-SUAS TRAINING OPERATIONS. VENDORS MUST PROVIDE THE REQUIRED CLEARED PERSONNEL, CURRICULUM DEVELOPMENT, AND INSTRUCTION ACROSS MULTIPLE LOCATIONS, MANAGING UP TO 15 CONCURRENT MTTS GLOBALLY.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 6273312.48,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-29",
+      "end_date": "2027-09-28",
+      "naics": "611430",
+      "psc": "U099",
+      "location": "ALEXANDRIA, VA, UNITED STATES",
+      "categories": [
+        "Training & exercise delivery"
+      ],
+      "matched_terms": [
+        "curriculum development"
+      ],
+      "search_terms": [
+        "curriculum development"
+      ],
+      "score": 79,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26CA116_9700_-NONE-_-NONE-/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Limited Liability Corporation",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "OWT GLOBAL, LIMITED LIABILITY COMPANY",
+      "potential_value": 38227320.24,
+      "set_aside": "NO SET ASIDE USED.",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
       "reported_subawards": 0,
       "detail_status": "Retrieved"
     },
@@ -1870,44 +1816,6 @@
       "detail_status": "Retrieved"
     },
     {
-      "id": "CONT_AWD_70FA6026F00000008_7022_70FA6025D00000003_7022",
-      "award_id": "70FA6026F00000008",
-      "company": "CDM FEDERAL PROGRAMS CORPORATION",
-      "uei": "DHS5ZJSFCSH9",
-      "description": "HAZARD MITIGATION ASSISTANCE DOCUMENTS, DESIGN, PROGRAM EVALUATION & BENEFIT COST ANALYSIS POLICY TECHNICAL ASSISTANCE SUPPORT SERVICES",
-      "agency": "Department of Homeland Security",
-      "subagency": "Federal Emergency Management Agency",
-      "amount": 1539584.97,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-20",
-      "end_date": "2027-07-19",
-      "naics": "541690",
-      "psc": "R499",
-      "location": "WASHINGTON, DC, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "program evaluation",
-        "technical assistance"
-      ],
-      "search_terms": [
-        "program evaluation",
-        "technical assistance"
-      ],
-      "score": 79,
-      "score_breakdown": {
-        "scope evidence": 39,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70FA6026F00000008_7022_70FA6025D00000003_7022/"
-    },
-    {
       "id": "CONT_AWD_140D0427F1244_1406_140D0423D0025_1406",
       "award_id": "140D0427F1244",
       "company": "THE QED GROUP LLC",
@@ -2056,113 +1964,53 @@
       "detail_status": "Retrieved"
     },
     {
-      "id": "CONT_AWD_36C10X26N0205_3600_36C10X25D0020_3600",
-      "award_id": "36C10X26N0205",
-      "company": "PROMETHEUS FEDERAL SERVICES LLC",
-      "uei": "G6Y7CGJ7JLU6",
-      "description": "STRATEGIC CHIEF FINANCIAL OFFICER (CFO) CAPABILITY BUILDING, TRAINING, AND COMMUNICATIONS SUPPORT.",
-      "agency": "Department of Veterans Affairs",
-      "subagency": "Department of Veterans Affairs",
-      "amount": 3292774.94,
+      "id": "CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732",
+      "award_id": "70B04C26F00001107",
+      "company": "CONTACT GOVERNMENT SERVICES LLC",
+      "uei": "H2GERTM5PNH3",
+      "description": "LEGAL STAFFING SUPPORT AND EDISCOVERY SERVICES",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "amount": 4969662.43,
       "award_date": "2026-09-29",
       "start_date": "2026-09-30",
-      "end_date": "2027-09-29",
+      "end_date": "2027-04-14",
       "naics": "541611",
-      "psc": "R408",
-      "location": "CHANTILLY, VA, UNITED STATES",
+      "psc": "R499",
+      "location": "ASHBURN, VA, UNITED STATES",
       "categories": [
-        "Strategic communications & engagement"
+        "Federal legal & consular"
       ],
       "matched_terms": [
-        "communications support"
+        "legal staffing"
       ],
       "search_terms": [
-        "communications support",
-        "management consulting",
-        "program management support"
+        "legal staffing",
+        "management consulting"
       ],
       "score": 78,
       "score_breakdown": {
-        "scope evidence": 34,
+        "scope evidence": 38,
         "service signal": 15,
         "value": 10,
-        "recency": 12,
+        "recency": 8,
         "remaining performance": 7
       },
-      "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_36C10X26N0205_3600_36C10X25D0020_3600/",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732/",
       "business_designation": "Small Business",
       "business_categories": [
         "Category Business",
         "Corporate Entity Not Tax Exempt",
-        "Limited Liability Corporation",
-        "Service Disabled Veteran Owned Business",
         "Small Business",
         "Special Designations",
-        "U.S.-Owned Business",
-        "Veteran Owned Business"
+        "U.S.-Owned Business"
       ],
-      "parent_company": "PROMETHEUS FEDERAL SERVICES LLC",
-      "potential_value": 5426608.37,
+      "parent_company": "CONTACT GOVERNMENT SERVICES LLC",
+      "potential_value": 9222054.0,
       "set_aside": null,
       "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_75F40126F19005_7524_75F40125A00011_7524",
-      "award_id": "75F40126F19005",
-      "company": "A P VENTURES, LLC",
-      "uei": "CF46HNY9JH31",
-      "description": "HYBRID FIRM-FIXED PRICE (FFP)/TIME-AND-MATERIALS (T&M) BPA ORDER FOR FDA TRAINING SUPPORT SERVICES AND ENTERPRISE LEARNING ECOSYSTEM SERVICES TO SUPPORT THE U.S. FOOD AND DRUG ADMINISTRATION (FDA), OFFICE OF OPERATIONS (OO), OFFICE OF HUMAN CAPIT",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Food and Drug Administration",
-      "amount": 1320429.58,
-      "award_date": "2026-09-29",
-      "start_date": "2026-09-30",
-      "end_date": "2027-09-29",
-      "naics": "541511",
-      "psc": "U099",
-      "location": "SILVER SPRING, MD, UNITED STATES",
-      "categories": [
-        "Training & exercise delivery"
-      ],
-      "matched_terms": [
-        "training support"
-      ],
-      "search_terms": [
-        "training support"
-      ],
-      "score": 78,
-      "score_breakdown": {
-        "scope evidence": 34,
-        "service signal": 15,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 7
-      },
-      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19005_7524_75F40125A00011_7524/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "Category Business",
-        "DoT Certified Disadvantaged Business Enterprise",
-        "Limited Liability Corporation",
-        "Minority Owned Business",
-        "Self-Certified Small Disadvantaged Business",
-        "Small Business",
-        "Special Designations",
-        "Indian (Subcontinent) American Owned Business",
-        "U.S.-Owned Business",
-        "Woman Owned Business",
-        "Women Owned Small Business"
-      ],
-      "parent_company": "A P VENTURES, LLC",
-      "potential_value": 9935054.41,
-      "set_aside": null,
-      "subcontracting_plan": null,
       "reported_subawards": 0,
       "detail_status": "Retrieved"
     },
@@ -2755,62 +2603,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_HQ003426FE330_9700_HQ003426DE004_9700/"
     },
     {
-      "id": "CONT_AWD_HT942626CE012_9700_-NONE-_-NONE-",
-      "award_id": "HT942626CE012",
-      "company": "TELSPACE SOLUTIONS, LLC",
-      "uei": "US9NAHYCKR23",
-      "description": "DEFENSE HEALTH AGENCY, OFFICE OF GENERAL COUNSEL, MEDICAL RESEARCH AND DEVELOPMENT LAW BRANCH, INTELLECTUAL PROPERTY DIVISION, PATENT PROSECUTION SUPPORT SERVICES",
-      "agency": "Department of Defense",
-      "subagency": "Defense Health Agency",
-      "amount": 1500000.0,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-06",
-      "end_date": "2027-07-05",
-      "naics": "541990",
-      "psc": "R418",
-      "location": "CHANTILLY, VA, UNITED STATES",
-      "categories": [
-        "Justice & law enforcement"
-      ],
-      "matched_terms": [
-        "prosecution"
-      ],
-      "search_terms": [
-        "prosecution"
-      ],
-      "score": 78,
-      "score_breakdown": {
-        "scope evidence": 38,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_HT942626CE012_9700_-NONE-_-NONE-/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "8(a) Program Participant",
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "DoT Certified Disadvantaged Business Enterprise",
-        "Limited Liability Corporation",
-        "Minority Owned Business",
-        "Self-Certified Small Disadvantaged Business",
-        "Small Business",
-        "Special Designations",
-        "Indian (Subcontinent) American Owned Business",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "TELSPACE SOLUTIONS, LLC",
-      "potential_value": 4500000.0,
-      "set_aside": "8(A) SOLE SOURCE",
-      "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
       "id": "CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009",
       "award_id": "70US0927F1DHS2686",
       "company": "MONKTON, INC.",
@@ -2915,57 +2707,6 @@
       "parent_company": "FRIENDS FROM THE CITY, LLC",
       "potential_value": 24908163.0,
       "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
-      "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900",
-      "award_id": "19GE5026F7025",
-      "company": "PRO-TELLIGENT, LLC",
-      "uei": "CB3GK7MZDYQ9",
-      "description": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME",
-      "agency": "Department of State",
-      "subagency": "Department of State",
-      "amount": 4205651.58,
-      "award_date": "2026-09-29",
-      "start_date": "2026-10-01",
-      "end_date": "2028-03-31",
-      "naics": "611430",
-      "psc": "R418",
-      "location": "ISRAEL",
-      "categories": [
-        "Justice & law enforcement"
-      ],
-      "matched_terms": [
-        "justice sector"
-      ],
-      "search_terms": [
-        "justice sector"
-      ],
-      "score": 77,
-      "score_breakdown": {
-        "scope evidence": 30,
-        "service signal": 15,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 10
-      },
-      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Limited Liability Corporation",
-        "Not Designated a Small Business",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "TETRA TECH, INC.",
-      "potential_value": 4205651.58,
-      "set_aside": "NO SET ASIDE USED.",
       "subcontracting_plan": "PLAN NOT REQUIRED",
       "reported_subawards": 0,
       "detail_status": "Retrieved"
@@ -3212,119 +2953,6 @@
       "potential_value": 2582386.85,
       "set_aside": "NO SET ASIDE USED.",
       "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_69319526F10028N_6955_69319525A000006_6955",
-      "award_id": "69319526F10028N",
-      "company": "TUBA GROUP, INC.",
-      "uei": "HFTZMGK1SDJ9",
-      "description": "THE PURPOSE OF THIS CALL ORDER AGAINST THE CORTAP BPA IS TO PROVIDE OVERSIGHT REVIEW, TECHNICAL ASSISTANCE, CORRECTIVE ACTION SUPPORT AND RECIPIENT TRAINING FOR FY 27 REVIEW CYCLE IN REGIONS 1, 2, & 3",
-      "agency": "Department of Transportation",
-      "subagency": "Federal Transit Administration",
-      "amount": 2271053.09,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-02",
-      "end_date": "2027-12-31",
-      "naics": "541219",
-      "psc": "R408",
-      "location": "VIENNA, VA, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "technical assistance"
-      ],
-      "search_terms": [
-        "program management support",
-        "technical assistance"
-      ],
-      "score": 77,
-      "score_breakdown": {
-        "scope evidence": 34,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 10
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_69319526F10028N_6955_69319525A000006_6955/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "8(a) Program Participant",
-        "Black American Owned Business",
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Minority Owned Business",
-        "Self-Certified Small Disadvantaged Business",
-        "Small Business",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "TUBA GROUP, INC.",
-      "potential_value": 2271053.09,
-      "set_aside": null,
-      "subcontracting_plan": null,
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_70FB8027F00000015_7022_70FA3021A00000006_7022",
-      "award_id": "70FB8027F00000015",
-      "company": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
-      "uei": "WD4UD1FWVYL3",
-      "description": "FEMA APPLICANT CASE TRACKER (FAC-TRAX) PROGRAM TECHNICAL ASSISTANCE AND SYSTEM SUSTAINMENT SUPPORT",
-      "agency": "Department of Homeland Security",
-      "subagency": "Federal Emergency Management Agency",
-      "amount": 4776804.8,
-      "award_date": "2026-12-26",
-      "start_date": "2026-12-29",
-      "end_date": "2027-12-28",
-      "naics": "541511",
-      "psc": "DA01",
-      "location": "SAN ANTONIO, TX, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "technical assistance"
-      ],
-      "search_terms": [
-        "technical assistance"
-      ],
-      "score": 76,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 15,
-        "remaining performance": 10
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70FB8027F00000015_7022_70FA3021A00000006_7022/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Black American Owned Business",
-        "Category Business",
-        "DoT Certified Disadvantaged Business Enterprise",
-        "Limited Liability Corporation",
-        "Minority Owned Business",
-        "Not Designated a Small Business",
-        "Self-Certified Small Disadvantaged Business",
-        "Service Disabled Veteran Owned Business",
-        "Small Business",
-        "Sole Proprietorship",
-        "Special Designations",
-        "U.S.-Owned Business",
-        "Veteran Owned Business"
-      ],
-      "parent_company": "APPDDICTIONSTUDIO LIMITED LIABILITY CO",
-      "potential_value": 14633439.7,
-      "set_aside": null,
-      "subcontracting_plan": null,
       "reported_subawards": 0,
       "detail_status": "Retrieved"
     },
@@ -3695,6 +3323,330 @@
       "detail_status": "Retrieved"
     },
     {
+      "id": "CONT_AWD_HDTRA126FE075_9700_HDTRA125DE005_9700",
+      "award_id": "HDTRA126FE075",
+      "company": "FLUOR INTERCONTINENTAL, INC",
+      "uei": "XMJWLE5WFT29",
+      "description": "FACILITIES IMPROVEMENT AND BIORISK MANAGEMENT CAPACITY BUILDING SUPPORT",
+      "agency": "Department of Defense",
+      "subagency": "Defense Threat Reduction Agency",
+      "amount": 5581315.36,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2030-09-29",
+      "naics": "541990",
+      "psc": "U008",
+      "location": "INDONESIA",
+      "categories": [
+        "Program delivery & advisory"
+      ],
+      "matched_terms": [
+        "capacity building"
+      ],
+      "search_terms": [
+        "capacity building",
+        "curriculum development"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 10
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HDTRA126FE075_9700_HDTRA125DE005_9700/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "FLUOR CORPORATION",
+      "potential_value": 13601815.55,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_36C10X26N0205_3600_36C10X25D0020_3600",
+      "award_id": "36C10X26N0205",
+      "company": "PROMETHEUS FEDERAL SERVICES LLC",
+      "uei": "G6Y7CGJ7JLU6",
+      "description": "STRATEGIC CHIEF FINANCIAL OFFICER (CFO) CAPABILITY BUILDING, TRAINING, AND COMMUNICATIONS SUPPORT.",
+      "agency": "Department of Veterans Affairs",
+      "subagency": "Department of Veterans Affairs",
+      "amount": 3292774.94,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541611",
+      "psc": "R408",
+      "location": "CHANTILLY, VA, UNITED STATES",
+      "categories": [
+        "Strategic communications & engagement"
+      ],
+      "matched_terms": [
+        "communications support"
+      ],
+      "search_terms": [
+        "communications support",
+        "management consulting",
+        "program management support"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_36C10X26N0205_3600_36C10X25D0020_3600/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Limited Liability Corporation",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "PROMETHEUS FEDERAL SERVICES LLC",
+      "potential_value": 5426608.37,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012",
+      "award_id": "70RDA126FC0000055",
+      "company": "ADC LTD NM",
+      "uei": "NNK9K1JVKNU1",
+      "description": "DHS BACKGROUND INVESTIGATIVE SERVICES",
+      "agency": "Department of Homeland Security",
+      "subagency": "Office of Procurement Operations",
+      "amount": 2499950.0,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-29",
+      "end_date": "2027-03-28",
+      "naics": "561612",
+      "psc": "R615",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "investigative services"
+      ],
+      "search_terms": [
+        "investigative services"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 38,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 3
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000055_7001_70CMSD26A00000001_7012/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Hispanic American Owned Business",
+        "Minority Owned Business",
+        "Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business",
+        "Woman Owned Business"
+      ],
+      "parent_company": "ADC LTD NM",
+      "potential_value": 3052007.0,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_W91QF526FA122_9700_W911S026DA008_9700",
+      "award_id": "W91QF526FA122",
+      "company": "CHITRA PRODUCTIONS LLC",
+      "uei": "FZA5KT3QE4H3",
+      "description": "INSTRUCTOR, TRAINING SUPPORT AND DEVELOPMENT",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 2216563.39,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "611430",
+      "psc": "U008",
+      "location": "FORT LEE, VA, UNITED STATES",
+      "categories": [
+        "Training & exercise delivery"
+      ],
+      "matched_terms": [
+        "training support"
+      ],
+      "search_terms": [
+        "curriculum development",
+        "training support"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W91QF526FA122_9700_W911S026DA008_9700/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Not Designated a Small Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "CHITRA PRODUCTIONS",
+      "potential_value": 2216563.39,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_FA865826FB006_9700_FA865625DB007_9700",
+      "award_id": "FA865826FB006",
+      "company": "MODERN TECHNOLOGY SOLUTIONS, INC.",
+      "uei": "R8KMUKAJRKJ6",
+      "description": "ENGINEERING, MODELING, SIMULATION, AND DATA ANALYSIS SERVICES TO EVALUATE MUNITIONS PERFORMANCE, TECHNOLOGY INTEGRATION, AND CAPABILITY GAPS.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 1573467.65,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "332993",
+      "psc": "AC24",
+      "location": "ALEXANDRIA, VA, UNITED STATES",
+      "categories": [
+        "Technology, data & due diligence"
+      ],
+      "matched_terms": [
+        "technology integration"
+      ],
+      "search_terms": [
+        "technology integration"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA865826FB006_9700_FA865625DB007_9700/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "Subchapter S Corporation",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "MODERN TECHNOLOGY SOLUTIONS, INC.",
+      "potential_value": 8825107.36,
+      "set_aside": null,
+      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_75F40126F19005_7524_75F40125A00011_7524",
+      "award_id": "75F40126F19005",
+      "company": "A P VENTURES, LLC",
+      "uei": "CF46HNY9JH31",
+      "description": "HYBRID FIRM-FIXED PRICE (FFP)/TIME-AND-MATERIALS (T&M) BPA ORDER FOR FDA TRAINING SUPPORT SERVICES AND ENTERPRISE LEARNING ECOSYSTEM SERVICES TO SUPPORT THE U.S. FOOD AND DRUG ADMINISTRATION (FDA), OFFICE OF OPERATIONS (OO), OFFICE OF HUMAN CAPIT",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "amount": 1320429.58,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-09-29",
+      "naics": "541511",
+      "psc": "U099",
+      "location": "SILVER SPRING, MD, UNITED STATES",
+      "categories": [
+        "Training & exercise delivery"
+      ],
+      "matched_terms": [
+        "training support"
+      ],
+      "search_terms": [
+        "training support"
+      ],
+      "score": 74,
+      "score_breakdown": {
+        "scope evidence": 34,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19005_7524_75F40125A00011_7524/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Small Business",
+        "Special Designations",
+        "Indian (Subcontinent) American Owned Business",
+        "U.S.-Owned Business",
+        "Woman Owned Business",
+        "Women Owned Small Business"
+      ],
+      "parent_company": "A P VENTURES, LLC",
+      "potential_value": 9935054.41,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
       "id": "CONT_AWD_SP330026F1057_9700_SP330023D0010_9700",
       "award_id": "SP330026F1057",
       "company": "ACCENTURE FEDERAL SERVICES LLC",
@@ -3839,27 +3791,7 @@
       },
       "pitch": "Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W91QF526FA113_9700_W911S026DA008_9700/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Category Business",
-        "Limited Liability Corporation",
-        "Minority Owned Business",
-        "Not Designated a Small Business",
-        "Self-Certified Small Disadvantaged Business",
-        "Small Business",
-        "Special Designations",
-        "Indian (Subcontinent) American Owned Business",
-        "U.S.-Owned Business",
-        "Woman Owned Business",
-        "Women Owned Small Business"
-      ],
-      "parent_company": "CHITRA PRODUCTIONS",
-      "potential_value": 7653580.44,
-      "set_aside": null,
-      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W91QF526FA113_9700_W911S026DA008_9700/"
     },
     {
       "id": "CONT_AWD_70RCSJ26FC0000015_7001_70RCSJ24A00000024_7001",
@@ -4648,7 +4580,7 @@
       "description": "SBTC LOGISTICS AND TRAINING SUPPORT",
       "agency": "Department of Defense",
       "subagency": "Department of the Navy",
-      "amount": 4384801.88,
+      "amount": 4430801.88,
       "award_date": "2026-09-15",
       "start_date": "2026-09-19",
       "end_date": "2027-09-18",
@@ -5885,6 +5817,64 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_M9549426F0001_9700_GS00F188CA_4732/"
     },
     {
+      "id": "CONT_AWD_70FB8027F00000015_7022_70FA3021A00000006_7022",
+      "award_id": "70FB8027F00000015",
+      "company": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
+      "uei": "WD4UD1FWVYL3",
+      "description": "FEMA APPLICANT CASE TRACKER (FAC-TRAX) PROGRAM TECHNICAL ASSISTANCE AND SYSTEM SUSTAINMENT SUPPORT",
+      "agency": "Department of Homeland Security",
+      "subagency": "Federal Emergency Management Agency",
+      "amount": 4776804.8,
+      "award_date": "2026-12-26",
+      "start_date": "2026-12-29",
+      "end_date": "2027-12-28",
+      "naics": "541511",
+      "psc": "DA01",
+      "location": "SAN ANTONIO, TX, UNITED STATES",
+      "categories": [
+        "Program delivery & advisory"
+      ],
+      "matched_terms": [
+        "technical assistance"
+      ],
+      "search_terms": [
+        "technical assistance"
+      ],
+      "score": 73,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70FB8027F00000015_7022_70FA3021A00000006_7022/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Black American Owned Business",
+        "Category Business",
+        "DoT Certified Disadvantaged Business Enterprise",
+        "Limited Liability Corporation",
+        "Minority Owned Business",
+        "Not Designated a Small Business",
+        "Self-Certified Small Disadvantaged Business",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Sole Proprietorship",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "APPDDICTIONSTUDIO LIMITED LIABILITY CO",
+      "potential_value": 14633439.7,
+      "set_aside": null,
+      "subcontracting_plan": null,
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
       "id": "CONT_AWD_70FB8027F00000014_7022_70FA3021A00000006_7022",
       "award_id": "70FB8027F00000014",
       "company": "APPDDICTIONSTUDIO LIMITED LIABILITY COMPANY",
@@ -6203,6 +6193,42 @@
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FC0000037_7001_70RCSJ25A00000024_7001/"
+    },
+    {
+      "id": "CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900",
+      "award_id": "19GE5026F7025",
+      "company": "PRO-TELLIGENT, LLC",
+      "uei": "CB3GK7MZDYQ9",
+      "description": "JUSTICE SECTOR ASSISTANCE PROJECT (JSAP) FOR INL/AME",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 4205651.58,
+      "award_date": "2026-09-29",
+      "start_date": "2026-10-01",
+      "end_date": "2028-03-31",
+      "naics": "611430",
+      "psc": "R418",
+      "location": "ISRAEL",
+      "categories": [
+        "Justice & law enforcement"
+      ],
+      "matched_terms": [
+        "justice sector"
+      ],
+      "search_terms": [
+        "justice sector"
+      ],
+      "score": 73,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 10
+      },
+      "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900/"
     },
     {
       "id": "CONT_AWD_FA830726CB016_9700_-NONE-_-NONE-",
@@ -6578,7 +6604,7 @@
       "description": "ARMY SOFTWARE & INNOVATION CENTER(ASIC) CENTERWIDE IDIQ FOR SOFTWARE ENGINEERING TECHNICAL ASSISTANCE (SETA) CONSOLIDATED TASK ORDER",
       "agency": "Department of Defense",
       "subagency": "Department of the Army",
-      "amount": 16319258.36,
+      "amount": 16735121.8,
       "award_date": "2026-09-01",
       "start_date": "2026-09-10",
       "end_date": "2027-09-09",
@@ -6607,6 +6633,42 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_W51AA126FA278_9700_W56JSR22D0005_9700/"
     },
     {
+      "id": "CONT_AWD_FA481426F0109_9700_47QRCA25DS737_4732",
+      "award_id": "FA481426F0109",
+      "company": "HORIZON STRATEGIES LLC",
+      "uei": "QCXUREX4LCL3",
+      "description": "PKB STRATEGY, PLANS, POLICY SUPPORT (SPPS) USCENTCOM",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Air Force",
+      "amount": 6790030.26,
+      "award_date": "2026-08-28",
+      "start_date": "2026-09-13",
+      "end_date": "2027-09-12",
+      "naics": "541612",
+      "psc": "L099",
+      "location": "TAMPA, FL, UNITED STATES",
+      "categories": [
+        "Program delivery & advisory"
+      ],
+      "matched_terms": [
+        "policy support"
+      ],
+      "search_terms": [
+        "policy support"
+      ],
+      "score": 71,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0109_9700_47QRCA25DS737_4732/"
+    },
+    {
       "id": "CONT_AWD_W912CL26FA027_9700_N0002325D0078_9700",
       "award_id": "W912CL26FA027",
       "company": "S.C.A. - SHIPPING CONSULTANTS ASSOCIATED LTD.",
@@ -6614,7 +6676,7 @@
       "description": "NON-PERSONAL SERVICES CONTRACT FOR EXPEDITIONARY BASE LIFE SUPPORT, COMMUNICATIONS SUPPORT ELEMENT INFRASTRUCTURE, AVIATION SUPPORT ELEMENT MAINTENANCE/HOUSING, AND MEDICAL SUPPORT DETACHMENT SURGICAL CARE INFRASTRUCTURE AT ESMERALDAS, ECUADOR",
       "agency": "Department of Defense",
       "subagency": "Department of the Army",
-      "amount": 5486201.6,
+      "amount": 5547676.6,
       "award_date": "2026-08-25",
       "start_date": "2026-08-26",
       "end_date": "2027-09-30",
@@ -7040,42 +7102,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_SPE8EL26F1CKX_9700_SPE8EJ21D1020_9700/"
     },
     {
-      "id": "CONT_AWD_47QFCA26F0024_4732_47QTCK18D0003_4732",
-      "award_id": "47QFCA26F0024",
-      "company": "GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC.",
-      "uei": "SMNWM6HN79X5",
-      "description": "ENTERPRISE NETWORK OPERATIONS AND CYBERSECURITY SUPPORT ENOCS",
-      "agency": "General Services Administration",
-      "subagency": "Federal Acquisition Service",
-      "amount": 90724827.0,
-      "award_date": "2026-07-01",
-      "start_date": "2026-06-29",
-      "end_date": "2027-06-30",
-      "naics": "541512",
-      "psc": "DJ10",
-      "location": "ARLINGTON, VA, UNITED STATES",
-      "categories": [
-        "Technology, data & due diligence"
-      ],
-      "matched_terms": [
-        "cybersecurity support"
-      ],
-      "search_terms": [
-        "cybersecurity support"
-      ],
-      "score": 71,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 15,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_47QFCA26F0024_4732_47QTCK18D0003_4732/"
-    },
-    {
       "id": "CONT_AWD_2099CF27F00006_2001_20341221A00001_2036",
       "award_id": "2099CF27F00006",
       "company": "DELOITTE & TOUCHE LLP",
@@ -7329,42 +7355,6 @@
       "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA126FR0000056_7001_47QRAA21D001T_4732/"
-    },
-    {
-      "id": "CONT_AWD_70B01C26F00001135_7014_70B01C25A00000029_7014",
-      "award_id": "70B01C26F00001135",
-      "company": "EAGLE HILL CONSULTING, LLC",
-      "uei": "PEGRG88NN3T8",
-      "description": "CONTRACTOR SHALL PROVIDE STRATEGIC PROGRAM MANAGEMENT SUPPORT IN PROGRAM MANAGEMENT, COMMUNICATIONS AND ENGAGEMENT AND OPERATIONAL SUPPORT TASK AREAS.",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Customs and Border Protection",
-      "amount": 2774603.6,
-      "award_date": "2026-09-29",
-      "start_date": "2026-09-29",
-      "end_date": "2027-09-29",
-      "naics": "541612",
-      "psc": "R408",
-      "location": "WASHINGTON, DC, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "program management support"
-      ],
-      "search_terms": [
-        "program management support"
-      ],
-      "score": 70,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 7
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26F00001135_7014_70B01C25A00000029_7014/"
     },
     {
       "id": "CONT_AWD_15PBJA26F00000007_1550_GS35F405DA_4732",
@@ -7910,41 +7900,40 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_70FB7027F00000005_7022_70FB7025D00000001_7022/"
     },
     {
-      "id": "CONT_AWD_15BPCC27F00000026_1540_75N98119D00015_7529",
-      "award_id": "15BPCC27F00000026",
-      "company": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
-      "uei": "FZNCSKF4X6D9",
-      "description": "INFORMATION TECHNOLOGY CYBER SECURITY SUPPORT SERVICES 4 MONTH EXT (OCTOBER 11/15/2026 THRU 03/15/2027) EO:14398",
-      "agency": "Department of Justice",
-      "subagency": "Federal Prison System / Bureau of Prisons",
-      "amount": 2390876.29,
-      "award_date": "2026-11-13",
-      "start_date": "2026-11-15",
-      "end_date": "2027-03-15",
-      "naics": "541512",
-      "psc": "R408",
-      "location": "MCLEAN, VA, UNITED STATES",
+      "id": "CONT_AWD_W912DY26FA538_9700_W912DY23D0003_9700",
+      "award_id": "W912DY26FA538",
+      "company": "HDR ENGINEERING, INC.",
+      "uei": "HDRMQ3TS4BX8",
+      "description": "FY26 US ARMY GARRISON JAPAN (USAGJ) AND 9TH MISSION SUPPORT COMMAND (9MSC) PLANNING AND PROGRAMMING SUPPORT",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 2617168.78,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-29",
+      "end_date": "2028-09-29",
+      "naics": "541310",
+      "psc": "C215",
+      "location": "COLORADO SPRINGS, CO, UNITED STATES",
       "categories": [
         "Defense mission & operational support"
       ],
       "matched_terms": [
-        "security support services"
+        "mission support"
       ],
       "search_terms": [
-        "program management support",
-        "security support services"
+        "mission support"
       ],
       "score": 69,
       "score_breakdown": {
         "scope evidence": 26,
         "service signal": 15,
         "value": 10,
-        "recency": 15,
-        "remaining performance": 3
+        "recency": 8,
+        "remaining performance": 10
       },
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_15BPCC27F00000026_1540_75N98119D00015_7529/"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912DY26FA538_9700_W912DY23D0003_9700/"
     },
     {
       "id": "CONT_AWD_W912DY26FA465_9700_W912DY24D0004_9700",
@@ -8345,79 +8334,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_N6449826F3110_9700_N6449821D0011_9700/"
     },
     {
-      "id": "CONT_AWD_W9128F26CA042_9700_-NONE-_-NONE-",
-      "award_id": "W9128F26CA042",
-      "company": "AHTNA-ARCADIS 8(A) JV, LLC",
-      "uei": "KEP5MNMM9YY5",
-      "description": "THIS IS A SERVICE CONTRACT TO PERFORM PROJECT MANAGEMENT, PLANNING DOCUMENTS DRAFTING, SITEWIDE GROUNDWATER SAMPLING EVENTS, HYDRAULIC INJECTIONS, OPERATION AND WINTERIZATION OF AN HRX WELL, DATA COLLECTION AND PERFORMANCE MONITORING.",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Army",
-      "amount": 4931719.63,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-01",
-      "end_date": "2031-06-30",
-      "naics": "562910",
-      "psc": "F108",
-      "location": "ANTIGO, WI, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "performance monitoring"
-      ],
-      "search_terms": [
-        "performance monitoring"
-      ],
-      "score": 69,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 10
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W9128F26CA042_9700_-NONE-_-NONE-/"
-    },
-    {
-      "id": "CONT_AWD_H9225726PE039_9700_-NONE-_-NONE-",
-      "award_id": "H9225726PE039",
-      "company": "WILLOWVIEW CONSULTING, INC.",
-      "uei": "TDRJBJNLN7C5",
-      "description": "COMBAT DEVELOPMENT SYSTEMS ENGINEERING AND TECHNICAL ASSISTANCE (SETA) SUPPORT",
-      "agency": "Department of Defense",
-      "subagency": "U.S. Special Operations Command",
-      "amount": 1592640.0,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-08",
-      "end_date": "2028-07-07",
-      "naics": "541690",
-      "psc": "R408",
-      "location": "JACKSONVILLE, NC, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "technical assistance"
-      ],
-      "search_terms": [
-        "program management support",
-        "technical assistance"
-      ],
-      "score": 69,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 10
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_H9225726PE039_9700_-NONE-_-NONE-/"
-    },
-    {
       "id": "CONT_AWD_HC104726F0053_9700_47QRAA19D009W_4732",
       "award_id": "HC104726F0053",
       "company": "ENTERPRISE RESOURCE PLANNING INTERNATIONAL, LLC",
@@ -8527,6 +8443,79 @@
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326F43000001_7008_GS00F029DA_4732/"
+    },
+    {
+      "id": "CONT_AWD_15BPCC27F00000026_1540_75N98119D00015_7529",
+      "award_id": "15BPCC27F00000026",
+      "company": "CREDENCE MANAGEMENT SOLUTIONS LIMITED LIABILITY COMPANY",
+      "uei": "FZNCSKF4X6D9",
+      "description": "INFORMATION TECHNOLOGY CYBER SECURITY SUPPORT SERVICES 4 MONTH EXT (OCTOBER 11/15/2026 THRU 03/15/2027) EO:14398",
+      "agency": "Department of Justice",
+      "subagency": "Federal Prison System / Bureau of Prisons",
+      "amount": 2390876.29,
+      "award_date": "2026-11-13",
+      "start_date": "2026-11-15",
+      "end_date": "2027-03-15",
+      "naics": "541512",
+      "psc": "R408",
+      "location": "MCLEAN, VA, UNITED STATES",
+      "categories": [
+        "Defense mission & operational support"
+      ],
+      "matched_terms": [
+        "security support services"
+      ],
+      "search_terms": [
+        "program management support",
+        "security support services"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 12,
+        "remaining performance": 3
+      },
+      "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_15BPCC27F00000026_1540_75N98119D00015_7529/"
+    },
+    {
+      "id": "CONT_AWD_70B01C26F00001135_7014_70B01C25A00000029_7014",
+      "award_id": "70B01C26F00001135",
+      "company": "EAGLE HILL CONSULTING, LLC",
+      "uei": "PEGRG88NN3T8",
+      "description": "CONTRACTOR SHALL PROVIDE STRATEGIC PROGRAM MANAGEMENT SUPPORT IN PROGRAM MANAGEMENT, COMMUNICATIONS AND ENGAGEMENT AND OPERATIONAL SUPPORT TASK AREAS.",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "amount": 2774603.6,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-29",
+      "end_date": "2027-09-29",
+      "naics": "541612",
+      "psc": "R408",
+      "location": "WASHINGTON, DC, UNITED STATES",
+      "categories": [
+        "Program delivery & advisory"
+      ],
+      "matched_terms": [
+        "program management support"
+      ],
+      "search_terms": [
+        "program management support"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26F00001135_7014_70B01C25A00000029_7014/"
     },
     {
       "id": "CONT_AWD_FA564126F0018_9700_FA564121D0002_9700",
@@ -9878,42 +9867,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_W900KK26FA147_9700_W9124717D0002_9700/"
     },
     {
-      "id": "CONT_AWD_FA481426F0109_9700_47QRCA25DS737_4732",
-      "award_id": "FA481426F0109",
-      "company": "HORIZON STRATEGIES LLC",
-      "uei": "QCXUREX4LCL3",
-      "description": "PKB STRATEGY, PLANS, POLICY SUPPORT (SPPS) USCENTCOM",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Air Force",
-      "amount": 1697892.78,
-      "award_date": "2026-08-28",
-      "start_date": "2026-09-13",
-      "end_date": "2027-09-12",
-      "naics": "541612",
-      "psc": "L099",
-      "location": "TAMPA, FL, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "policy support"
-      ],
-      "search_terms": [
-        "policy support"
-      ],
-      "score": 66,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_FA481426F0109_9700_47QRCA25DS737_4732/"
-    },
-    {
       "id": "CONT_AWD_FA814226F0027_9700_FA810222D0004_9700",
       "award_id": "FA814226F0027",
       "company": "ROCKWELL COLLINS, INC.",
@@ -11006,42 +10959,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_W91QEX26CA003_9700_-NONE-_-NONE-/"
     },
     {
-      "id": "CONT_AWD_N0042126F1121_9700_N0017825D7149_9700",
-      "award_id": "N0042126F1121",
-      "company": "BOWHEAD WEAPONS DEVELOPMENT SOLUTIONS LLC",
-      "uei": "ZEN6TGM6JT64",
-      "description": "PMA-275 CSS PROGRAM MANAGEMENT SUPPORT SERVICES",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Navy",
-      "amount": 3335880.39,
-      "award_date": "2026-07-01",
-      "start_date": "2026-07-01",
-      "end_date": "2027-07-31",
-      "naics": "541330",
-      "psc": "R408",
-      "location": "PATUXENT RIVER, MD, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "program management support"
-      ],
-      "search_terms": [
-        "program management support"
-      ],
-      "score": 66,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 7
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0042126F1121_9700_N0017825D7149_9700/"
-    },
-    {
       "id": "CONT_AWD_70CMSD26P00000140_7012_-NONE-_-NONE-",
       "award_id": "70CMSD26P00000140",
       "company": "SEARCHLIGHT CYBER LLC",
@@ -11076,6 +10993,42 @@
       "pitch": "Legal analysis of investigative findings, evidence assessment and defensible reporting.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD26P00000140_7012_-NONE-_-NONE-/"
+    },
+    {
+      "id": "CONT_AWD_W912CH26FA379_9700_W912CH26DA083_9700",
+      "award_id": "W912CH26FA379",
+      "company": "ECHODYNE CORP",
+      "uei": "PQ2DF16FQHA3",
+      "description": "THIS EFFORT IS FOCUSED ON PROVIDING OPERATIONAL UTILITY OF THESE SYSTEMS FOR USE BY DEPARTMENT OF WAR (DOW) PERSONNEL FOR FORCE PROTECTION, BASE DEFENSE, AND COUNTER-UAS OPERATIONS.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 3262662.0,
+      "award_date": "2026-09-29",
+      "start_date": "2026-09-30",
+      "end_date": "2027-03-03",
+      "naics": "334511",
+      "psc": "1550",
+      "location": "SAINT INIGOES, MD, UNITED STATES",
+      "categories": [
+        "Defense mission & operational support"
+      ],
+      "matched_terms": [
+        "force protection"
+      ],
+      "search_terms": [
+        "force protection"
+      ],
+      "score": 62,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 3
+      },
+      "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W912CH26FA379_9700_W912CH26DA083_9700/"
     },
     {
       "id": "CONT_AWD_70FB7026F00000080_7022_70FB7025D00000001_7022",
@@ -11515,42 +11468,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_70LGLY26CSSB00013_7015_-NONE-_-NONE-/"
     },
     {
-      "id": "CONT_AWD_19AQMM26C1240_1900_-NONE-_-NONE-",
-      "award_id": "19AQMM26C1240",
-      "company": "COMPETITION ROOFING INC",
-      "uei": "S5FLHJMJH9K6",
-      "description": "CHANCERY, CONSULAR, IMOT, PCC, IPC, AND ESO OUTBUILDING ROOF REPLACEMENTS IN SEOUL, SOUTH KOREA",
-      "agency": "Department of State",
-      "subagency": "Department of State",
-      "amount": 3893801.0,
-      "award_date": "2026-09-29",
-      "start_date": "2026-10-12",
-      "end_date": "2027-09-07",
-      "naics": "238160",
-      "psc": "Z1AA",
-      "location": "KOREA, SOUTH",
-      "categories": [
-        "Federal legal & consular"
-      ],
-      "matched_terms": [
-        "consular"
-      ],
-      "search_terms": [
-        "consular"
-      ],
-      "score": 59,
-      "score_breakdown": {
-        "scope evidence": 30,
-        "service signal": 0,
-        "value": 10,
-        "recency": 12,
-        "remaining performance": 7
-      },
-      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
-      "caution": "Possible supply-only procurement; verify scope.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C1240_1900_-NONE-_-NONE-/"
-    },
-    {
       "id": "CONT_AWD_70CMSD26FR0000165_7012_NNG15SC82B_8000",
       "award_id": "70CMSD26FR0000165",
       "company": "NEW TECH SOLUTIONS, INC.",
@@ -11701,6 +11618,42 @@
       "pitch": "Security-sector legal advisory, international law, policy and operational legal training.",
       "caution": "Possible supply-only procurement; verify scope.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W912PB26FA522_9700_W912PB26DA015_9700/"
+    },
+    {
+      "id": "CONT_AWD_19AQMM26C1240_1900_-NONE-_-NONE-",
+      "award_id": "19AQMM26C1240",
+      "company": "COMPETITION ROOFING INC",
+      "uei": "S5FLHJMJH9K6",
+      "description": "CHANCERY, CONSULAR, IMOT, PCC, IPC, AND ESO OUTBUILDING ROOF REPLACEMENTS IN SEOUL, SOUTH KOREA",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "amount": 3893801.0,
+      "award_date": "2026-09-29",
+      "start_date": "2026-10-12",
+      "end_date": "2027-09-07",
+      "naics": "238160",
+      "psc": "Z1AA",
+      "location": "KOREA, SOUTH",
+      "categories": [
+        "Federal legal & consular"
+      ],
+      "matched_terms": [
+        "consular"
+      ],
+      "search_terms": [
+        "consular"
+      ],
+      "score": 55,
+      "score_breakdown": {
+        "scope evidence": 30,
+        "service signal": 0,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.",
+      "caution": "Possible supply-only procurement; verify scope.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26C1240_1900_-NONE-_-NONE-/"
     },
     {
       "id": "CONT_AWD_W91CRB26CA029_9700_-NONE-_-NONE-",
