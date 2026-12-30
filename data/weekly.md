@@ -1,5 +1,5 @@
 # Lexpat — top 100 contract leads
-Updated 2026-12-29 | 2026-07-02 to 2026-12-29
+Updated 2026-12-30 | 2026-07-03 to 2026-12-30
 
 Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days.
 
@@ -11,23 +11,7 @@ LITIGATION SUPPORT SERVICES
 [Award 19AQMM27F0071](https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0071_1900_47QSMA19D08PL_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 2. DELOITTE CONSULTING LLP — 87/100
-Department of State | $6,235,944 obligated | Awarded 2026-09-30
-LITIGATION SUPPORT SERVICES
-**Business designation:** Not Designated a Small Business | **Potential value:** 19232747.2
-**Lexpat angle:** Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.
-[Award 19AQMM26F7119](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F7119_1900_19AQMM19A0280_1900/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
-**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
-
-## 3. GUIDEHOUSE INC. — 86/100
-Department of Health and Human Services | $69,900,000 obligated | Awarded 2026-09-30
-ACF ADOLESCENT SOCIAL AND YOUTH ENGAGEMENT SERVICES PROVIDE THE GOVERNMENT WITH COMPREHENSIVE, INTEGRATED, NATIONAL ADOLESCENT SOCIAL SERVICES TRAINING, TECHNICAL ASSISTANCE, AND YOUTH ENGAGEMENT CAPABILITY.
-**Business designation:** Not Designated a Small Business | **Potential value:** 86122613.24
-**Lexpat angle:** Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.
-[Award 7571MN26F80170](https://www.usaspending.gov/award/CONT_AWD_7571MN26F80170_7571_GS00F045DA_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
-**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
-
-## 4. MARINOSCI LAW GROUP, P.C. — 85/100
+## 2. MARINOSCI LAW GROUP, P.C. — 85/100
 Department of Agriculture | $2,332,740 obligated | Awarded 2026-12-23
 JUDICIAL AND NON-JUDICIAL FORECLOSURE LEGAL SERVICES & RELATED TECHNICAL SUPPORT FOR THE STATES OF NORTH CAROLINA, SOUTH CAROLINA, AND ARKANSAS
 **Business designation:** Not Designated a Small Business | **Potential value:** 2332740.0
@@ -35,7 +19,7 @@ JUDICIAL AND NON-JUDICIAL FORECLOSURE LEGAL SERVICES & RELATED TECHNICAL SUPPORT
 [Award 12SAD227C0001](https://www.usaspending.gov/award/CONT_AWD_12SAD227C0001_12E3_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 5. VANTOR SERVICES INC. — 85/100
+## 3. VANTOR SERVICES INC. — 85/100
 Department of the Interior | $4,398,855 obligated | Awarded 2026-10-23
 EXPANDING THE IMPLEMENTATION OF AI / ML TO PERFORM FORENSIC ANALYSIS OF HISTORIC AND NEW DATA TO IDENTIFY EXTREMELY LOW FREQUENCY SUSPECT ACTIVITIES NOT CURRENTLY KNOWN TO BE OCCURRING.
 **Business designation:** Not Designated a Small Business | **Potential value:** 20997089.94
@@ -43,7 +27,7 @@ EXPANDING THE IMPLEMENTATION OF AI / ML TO PERFORM FORENSIC ANALYSIS OF HISTORIC
 [Award 140D0427C0152](https://www.usaspending.gov/award/CONT_AWD_140D0427C0152_1406_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 6. BIXAL SOLUTIONS INCORPORATED — 84/100
+## 4. BIXAL SOLUTIONS INCORPORATED — 84/100
 Department of Health and Human Services | $2,370,181 obligated | Awarded 2026-12-22
 NATIONAL HUMAN TRAFFICKING TRAINING AND TECHNICAL ASSISTANCE CENTER (NHTTAC) SUPPORT SERVICES. THE CONTRACT IMPLEMENTS STATUTORY REQUIREMENTS TO STRENGTHEN THE HHS RESPONSE TO HUMAN TRAFFICKING VIA TRAINING AND SPECIALIZED TECHNICAL ASSISTANCE.
 **Business designation:** Small Business | **Potential value:** 12930322.82
@@ -51,15 +35,15 @@ NATIONAL HUMAN TRAFFICKING TRAINING AND TECHNICAL ASSISTANCE CENTER (NHTTAC) SUP
 [Award 7571PS27F80011](https://www.usaspending.gov/award/CONT_AWD_7571PS27F80011_7571_GS00F439GA_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 7. ATTAINX INC. — 83/100
-Department of Homeland Security | $7,454,888 obligated | Awarded 2026-09-30
-TASK ORDER FOR CRITICAL INFRASTRUCTURE ENGAGEMENT AND ADVISORY SUPPORT SERVICES, FOR THE STAKEHOLDER ENGAGEMENT DIVISION (SED).
-**Business designation:** Small Business | **Potential value:** 15058542.06
-**Lexpat angle:** Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.
-[Award 70RCSJ26FR0000055](https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000055_7001_47QRCA24DW109_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+## 5. DELOITTE CONSULTING LLP — 83/100
+Department of State | $6,235,944 obligated | Awarded 2026-09-30
+LITIGATION SUPPORT SERVICES
+**Business designation:** Not Designated a Small Business | **Potential value:** 19232747.2
+**Lexpat angle:** Attorneys, legal policy specialists, litigation support, consular and immigration law expertise.
+[Award 19AQMM26F7119](https://www.usaspending.gov/award/CONT_AWD_19AQMM26F7119_1900_19AQMM19A0280_1900/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 8. CELLEBRITE INC — 83/100
+## 6. CELLEBRITE INC — 83/100
 Department of Homeland Security | $12,794,860 obligated | Awarded 2026-09-15
 THIS CONTRACT PROVIDES CELLEBRITE PRODUCTS AND SERVICES TO SUPPORT HOMELAND SECURITY INVESTIGATIONS WITH DIGITAL FORENSIC CAPABILITIES, TECHNICAL SUPPORT, AND RELATED MISSION NEEDS
 **Business designation:** Not Designated a Small Business | **Potential value:** 12794860.0
@@ -67,7 +51,7 @@ THIS CONTRACT PROVIDES CELLEBRITE PRODUCTS AND SERVICES TO SUPPORT HOMELAND SECU
 [Award 70CMSD26FR0000130](https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000130_7012_70CMSD26D00000001_7012/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 9. RANK ONE COMPUTING CORPORATION — 83/100
+## 7. RANK ONE COMPUTING CORPORATION — 83/100
 Department of Justice | $7,414,144 obligated | Awarded 2026-09-14
 DEVELOPMENT AND SUPPORT OF A DIGITAL EVIDENCE REVIEW PLATFORM (DERP) FOR INGESTION, REVIEW, ANALYSIS, AND PRODUCTION OF EDISCOVERY CONTENT, INCLUDING CELL PHONE AND SOCIAL MEDIA DATA, SUPPORTING FEDERAL PROSECUTIONS.
 **Business designation:** Small Business | **Potential value:** 64301418.24
@@ -75,7 +59,7 @@ DEVELOPMENT AND SUPPORT OF A DIGITAL EVIDENCE REVIEW PLATFORM (DERP) FOR INGESTI
 [Award 15JPSS26F00001694](https://www.usaspending.gov/award/CONT_AWD_15JPSS26F00001694_1501_47QTCA26D003Z_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 10. FCN, INC. — 82/100
+## 8. FCN, INC. — 82/100
 Department of the Treasury | $1,305,143 obligated | Awarded 2026-12-04
 GOOGLE CONTACT CENTER ARTIFICIAL INTELLIGENCE SUPPORT SERVICES
 **Business designation:** Small Business | **Potential value:** 2610285.6
@@ -83,7 +67,7 @@ GOOGLE CONTACT CENTER ARTIFICIAL INTELLIGENCE SUPPORT SERVICES
 [Award 2032H527F00010](https://www.usaspending.gov/award/CONT_AWD_2032H527F00010_2050_NNG15SC71B_8000/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 11. PAE GOVERNMENT SERVICES, INC. — 82/100
+## 9. PAE GOVERNMENT SERVICES, INC. — 82/100
 Department of Justice | $1,000,000 obligated | Awarded 2026-11-04
 WESTERN HEM DIGITAL FORENSICS
 **Business designation:** Not Designated a Small Business | **Potential value:** 1000000.0
@@ -91,7 +75,15 @@ WESTERN HEM DIGITAL FORENSICS
 [Award 15JPSS27F00000063](https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000063_1501_15JPSS20D00000035_1501/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 12. SRCTEC, LLC — 82/100
+## 10. GUIDEHOUSE INC. — 82/100
+Department of Health and Human Services | $69,900,000 obligated | Awarded 2026-09-30
+ACF ADOLESCENT SOCIAL AND YOUTH ENGAGEMENT SERVICES PROVIDE THE GOVERNMENT WITH COMPREHENSIVE, INTEGRATED, NATIONAL ADOLESCENT SOCIAL SERVICES TRAINING, TECHNICAL ASSISTANCE, AND YOUTH ENGAGEMENT CAPABILITY.
+**Business designation:** Not Designated a Small Business | **Potential value:** 86122613.24
+**Lexpat angle:** Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.
+[Award 7571MN26F80170](https://www.usaspending.gov/award/CONT_AWD_7571MN26F80170_7571_GS00F045DA_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
+
+## 11. SRCTEC, LLC — 82/100
 Department of Defense | $10,240,000 obligated | Awarded 2026-09-28
 SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1540 UNITS ARE $3.5M EACH. REMOTE, ON-SITE, AND TRAINING SUPPORT COSTS ARE PER-UNIT AND TBD BASED ON FINAL PROGRAM NEEDS.
 **Business designation:** Not Designated a Small Business | **Potential value:** 10240000.0
@@ -99,7 +91,7 @@ SRC IS TO PROVIDE UNIQUE TOWER GRYPHON R1440 PRICED AT A 1X RATE OF $2.8M AND R1
 [Award W912CH26FA226](https://www.usaspending.gov/award/CONT_AWD_W912CH26FA226_9700_W912CH26DA074_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 13. WSP USA INC — 82/100
+## 12. WSP USA INC — 82/100
 Department of Defense | $7,857,146 obligated | Awarded 2026-09-24
 ARCHITECT-ENGINEERING ENVIRONMENTAL SERVICES (AE-ES 23) TO COMPLETE FINAL REMEDIAL INVESTIGATION AND FULL RISK ASSESSMENT DATA GAPS AT FORMER LORING AIR FORCE BASE, MAINE (PROJECT NO.:NRCH20267242)
 **Business designation:** Not Designated a Small Business | **Potential value:** 7857146.0
@@ -107,7 +99,7 @@ ARCHITECT-ENGINEERING ENVIRONMENTAL SERVICES (AE-ES 23) TO COMPLETE FINAL REMEDI
 [Award FA890326F0033](https://www.usaspending.gov/award/CONT_AWD_FA890326F0033_9700_FA890325D0016_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 14. WALTER R MCDONALD & ASSOCIATES, INC. — 82/100
+## 13. WALTER R MCDONALD & ASSOCIATES, INC. — 82/100
 Department of the Interior | $1,015,120 obligated | Awarded 2026-09-23
 ADMINISTRATION FOR COMMUNITY LIVING (ACL) OLDER AMERICANS ACT (OAA) TECHNICAL ASSISTANCE (TA) AND TRAINING SUPPORT
 **Business designation:** Small Business | **Potential value:** 3375901.3
@@ -115,7 +107,7 @@ ADMINISTRATION FOR COMMUNITY LIVING (ACL) OLDER AMERICANS ACT (OAA) TECHNICAL AS
 [Award 140D0426F1098](https://www.usaspending.gov/award/CONT_AWD_140D0426F1098_1406_140D0424D0040_1406/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 15. AHTNA ENGINEERING SERVICES, LLC — 82/100
+## 14. AHTNA ENGINEERING SERVICES, LLC — 82/100
 Department of Defense | $8,979,993 obligated | Awarded 2026-09-21
 COMPLETE PFAS BACKGROUND STUDY, FINAL REMEDIAL INVESTIGATION, FULL RISK ASSESSMENT, AND FEASIBILITY STUDY AT FORMER PLATTSBURGH AIR FORCE BASE, NEW YORK. PROJECT NUMBER: THWA20267242
 **Business designation:** Small Business | **Potential value:** 8979992.66
@@ -123,7 +115,7 @@ COMPLETE PFAS BACKGROUND STUDY, FINAL REMEDIAL INVESTIGATION, FULL RISK ASSESSME
 [Award FA890326F0072](https://www.usaspending.gov/award/CONT_AWD_FA890326F0072_9700_FA890325D0014_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 16. ID.ME, LLC — 81/100
+## 15. ID.ME, LLC — 81/100
 Department of the Treasury | $14,493,886 obligated | Awarded 2026-12-21
 ORDER FOR IDENTITY VERIFICATION AND AUTHENTICATION PRODUCTS AND SERVICES (ID.ME).
 **Business designation:** Not Designated a Small Business | **Potential value:** 54476079.0
@@ -131,7 +123,7 @@ ORDER FOR IDENTITY VERIFICATION AND AUTHENTICATION PRODUCTS AND SERVICES (ID.ME)
 [Award 2032L227F00002](https://www.usaspending.gov/award/CONT_AWD_2032L227F00002_2001_2032L226A00006_2050/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 17. CDM FEDERAL PROGRAMS CORPORATION — 81/100
+## 16. CDM FEDERAL PROGRAMS CORPORATION — 81/100
 Department of Homeland Security | $1,195,207 obligated | Awarded 2026-12-03
 HAZARD MITIGATION ASSISTANCE BENEFIT COST ANALYSIS TOOLKIT TECHNICAL ASSISTANCE SUPPORT FOR THE DEVELOPMENT, MAINTENANCE, AND ENHANCEMENT OF BENEFIT-COST ANALYSIS METHODOLOGIES AND RELATED SYSTEMS. THIS TASK ORDER FOCUSES ON MAINTAINING AND IMPROVING
 **Business designation:** Not Designated a Small Business | **Potential value:** 1195206.74
@@ -139,15 +131,7 @@ HAZARD MITIGATION ASSISTANCE BENEFIT COST ANALYSIS TOOLKIT TECHNICAL ASSISTANCE 
 [Award 70FA6027F00000001](https://www.usaspending.gov/award/CONT_AWD_70FA6027F00000001_7022_70FA6025D00000003_7022/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 18. A4SAFE INC. — 81/100
-Department of Homeland Security | $1,198,326 obligated | Awarded 2026-09-30
-PROCURE BIOMETRIC AND IDENTITY MANAGEMENT TRAINING SERVICES, AND SUBJECT MATTER EXPERTISE (SME) FOR ONGOING EVALUATION OF EMERGING BIOMETRIC MODALITIES AND TECHNOLOGIES, ENHANCEMENT OF PERSON-CENTRIC IDENTITY DATA STANDARDS AND BIOMETRIC DATA QUALITY
-**Business designation:** Small Business | **Potential value:** 3669312.92
-**Lexpat angle:** Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.
-[Award 70RDA126FC0000049](https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000049_7001_70RDA125A00000003_7001/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
-**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
-
-## 19. THUNDERCAT TECHNOLOGY, LLC — 80/100
+## 17. THUNDERCAT TECHNOLOGY, LLC — 80/100
 Department of Health and Human Services | $9,064,124 obligated | Awarded 2026-09-24
 OPEN-SOURCE INTELLIGENCE (OSINT) SPONSOR MONITORING AND VETTING
 **Business designation:** Small Business | **Potential value:** 31582410.0
@@ -155,23 +139,23 @@ OPEN-SOURCE INTELLIGENCE (OSINT) SPONSOR MONITORING AND VETTING
 [Award 7571MN26F80124](https://www.usaspending.gov/award/CONT_AWD_7571MN26F80124_7571_NNG15SD26B_8000/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 20. NOBLIS, INC. — 79/100
-Department of Homeland Security | $5,387,681 obligated | Awarded 2026-09-30
-FOR INTELLIGENCE SUPPORT SERVICES TO ENSURE UNINTERRUPTED PROGRAMMATIC SUPPORT FOR THE CBRN MISSION
-**Business designation:** Not Designated a Small Business | **Potential value:** 5387680.62
-**Lexpat angle:** Legal analysis of investigative findings, evidence assessment and defensible reporting.
-[Award 70FA9026F00000006](https://www.usaspending.gov/award/CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+## 18. ATTAINX INC. — 79/100
+Department of Homeland Security | $7,454,888 obligated | Awarded 2026-09-30
+TASK ORDER FOR CRITICAL INFRASTRUCTURE ENGAGEMENT AND ADVISORY SUPPORT SERVICES, FOR THE STAKEHOLDER ENGAGEMENT DIVISION (SED).
+**Business designation:** Small Business | **Potential value:** 15058542.06
+**Lexpat angle:** Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.
+[Award 70RCSJ26FR0000055](https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000055_7001_47QRCA24DW109_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 21. OWT GLOBAL, LIMITED LIABILITY COMPANY — 79/100
-Department of Defense | $6,273,312 obligated | Awarded 2026-09-29
+## 19. OWT GLOBAL, LIMITED LIABILITY COMPANY — 79/100
+Department of Defense | $6,676,064 obligated | Awarded 2026-09-29
 JIATF 401 SEEKS MOBILE TRAINING TEAM (MTT) SERVICES FOR C-SUAS TRAINING OPERATIONS. VENDORS MUST PROVIDE THE REQUIRED CLEARED PERSONNEL, CURRICULUM DEVELOPMENT, AND INSTRUCTION ACROSS MULTIPLE LOCATIONS, MANAGING UP TO 15 CONCURRENT MTTS GLOBALLY.
-**Business designation:** Not Designated a Small Business | **Potential value:** 38227320.24
+**Business designation:** Not Designated a Small Business | **Potential value:** 38290320.25
 **Lexpat angle:** Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.
 [Award W912CH26CA116](https://www.usaspending.gov/award/CONT_AWD_W912CH26CA116_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 22. GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. — 79/100
+## 20. GENERAL DYNAMICS INFORMATION TECHNOLOGY, INC. — 79/100
 Department of Homeland Security | $6,244,229 obligated | Awarded 2026-09-25
 TASK ORDER 70T01026F7670N016 UNDER SPECIALIZED SECURITY TRAINING (SST) SERVICES IDIQ 70T01021D7670N001 TO PROVIDE TRAINING & DEVELOPMENT (T&D) THREAT MITIGATION, ENGINEERING, AND IMAGING (TME&I) SUPPORT
 **Business designation:** Not Designated a Small Business | **Potential value:** 6244229.45
@@ -179,7 +163,7 @@ TASK ORDER 70T01026F7670N016 UNDER SPECIALIZED SECURITY TRAINING (SST) SERVICES 
 [Award 70T01026F7670N012](https://www.usaspending.gov/award/CONT_AWD_70T01026F7670N012_7013_70T01021D7670N001_7013/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 23. AVER LLC — 79/100
+## 21. AVER LLC — 79/100
 Department of Homeland Security | $5,009,677 obligated | Awarded 2026-09-25
 THIS TASK ORDER SUPPORTS THE HOMELAND SECURITY INVESTIGATIONS, STUDENT EXCHANGE VISITOR PROGRAM WITH TECHNICAL, ANALYTICAL AND PROGRAM MANAGEMENT SUPPORT. THIS ORDER IS AN ADMINISTRATIVE TRANSFER OF GSA TASK ORDER 47QRAD20D1162/47QFPA24F0032.
 **Business designation:** Small Business | **Potential value:** 15484467.4
@@ -187,7 +171,7 @@ THIS TASK ORDER SUPPORTS THE HOMELAND SECURITY INVESTIGATIONS, STUDENT EXCHANGE 
 [Award 70CMSD26FR0000133](https://www.usaspending.gov/award/CONT_AWD_70CMSD26FR0000133_7012_47QRAD20D1162_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 24. ONEIDA ENVIRONMENTAL, LLC — 79/100
+## 22. ONEIDA ENVIRONMENTAL, LLC — 79/100
 Department of Defense | $2,765,928 obligated | Awarded 2026-09-22
 RCRA SUPPORT FOR ENVIRONMENTAL REGULATORY COMPLIANCE, STRATEGIC PLANNING, FACILITY TRANSITION OPERATIONS, AND TECHNICAL ASSISTANCE TO EVALUATE, MODIFY, AND CLOSE OUT THE CMA RCRA PERMIT AND COMPLIANCE ORDER AT THE FORMER PUEBLO CHEMICAL DEPOT.
 **Business designation:** Small Business | **Potential value:** 2765928.0
@@ -195,7 +179,7 @@ RCRA SUPPORT FOR ENVIRONMENTAL REGULATORY COMPLIANCE, STRATEGIC PLANNING, FACILI
 [Award W9128F26FA201](https://www.usaspending.gov/award/CONT_AWD_W9128F26FA201_9700_W9128F25DA015_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 25. SYSTEMS PLUS, INC. — 79/100
+## 23. SYSTEMS PLUS, INC. — 79/100
 Department of State | $9,340,953 obligated | Awarded 2026-09-11
 ----------\NAWARD--INSTRUCTIONAL SYSTEMS DESIGN AND DEVELOPMENT SERVICES--TRAINING SERVICES & CAMPUS OPERATIONS.
 **Business designation:** Not Designated a Small Business | **Potential value:** 9340952.75
@@ -203,7 +187,7 @@ Department of State | $9,340,953 obligated | Awarded 2026-09-11
 [Award 19FS1A26C0060](https://www.usaspending.gov/award/CONT_AWD_19FS1A26C0060_1900_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 26. CHEROKEE INSIGHTS LLC — 79/100
+## 24. CHEROKEE INSIGHTS LLC — 79/100
 Department of Defense | $7,012,570 obligated | Awarded 2026-09-04
 THIS IS A NON-PERSONAL SERVICE REQUIREMENT FOR A CONTRACTOR TO PROVIDE ALL NECESSARY PERSONNEL AND RESOURCES TO SUPPORT DCSAS BEHAVIORAL THREAT ANALYSIS CENTER (BTAC). (SEE ATTACHED PWS)
 **Business designation:** Small Business | **Potential value:** 8574072.0
@@ -211,7 +195,7 @@ THIS IS A NON-PERSONAL SERVICE REQUIREMENT FOR A CONTRACTOR TO PROVIDE ALL NECES
 [Award HS002126PE006](https://www.usaspending.gov/award/CONT_AWD_HS002126PE006_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 27. WANDER STAFFING LLC — 79/100
+## 25. WANDER STAFFING LLC — 79/100
 Department of Defense | $5,202,018 obligated | Awarded 2026-09-03
 MEDICAL EDUCATION AND TRAINING SUPPORT SERVICES
 **Business designation:** Small Business | **Potential value:** 5202018.12
@@ -219,7 +203,7 @@ MEDICAL EDUCATION AND TRAINING SUPPORT SERVICES
 [Award HT001126CE028](https://www.usaspending.gov/award/CONT_AWD_HT001126CE028_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 28. KENT CAMPA & KATE INC — 79/100
+## 26. KENT CAMPA & KATE INC — 79/100
 Department of State | $7,946,251 obligated | Awarded 2026-08-28
 DTET PROFESSIONAL AND TRAINING SUPPORT SERVICES
 **Business designation:** Small Business | **Potential value:** 7946251.34
@@ -227,7 +211,7 @@ DTET PROFESSIONAL AND TRAINING SUPPORT SERVICES
 [Award 19FS1A26F0017](https://www.usaspending.gov/award/CONT_AWD_19FS1A26F0017_1900_19FS1A23D7000_1900/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 29. DATAMINR, INC. — 79/100
+## 27. DATAMINR, INC. — 79/100
 Department of Defense | $32,489,916 obligated | Awarded 2026-08-26
 PROVIDE WEB-BASED, MOBILE, AND E-MAIL ALERTING ON BREAKING NEWS TO THE DEPARTMENT OF WAR (DOW) FOR FORCE PROTECTION AND FIRST RESPONSE AND MAINTAIN COMPLIANCE WITH THE TERMS OF SERVICE AND DATA USE POLICIES OF ALL THIRD PARTY PAI DATA SOURCES.
 **Business designation:** Not Designated a Small Business | **Potential value:** 301353118.52
@@ -235,7 +219,7 @@ PROVIDE WEB-BASED, MOBILE, AND E-MAIL ALERTING ON BREAKING NEWS TO THE DEPARTMEN
 [Award FA701426C0026](https://www.usaspending.gov/award/CONT_AWD_FA701426C0026_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 30. CUBIC DEFENSE APPLICATIONS, INC. — 79/100
+## 28. CUBIC DEFENSE APPLICATIONS, INC. — 79/100
 Department of Defense | $7,331,716 obligated | Awarded 2026-07-31
 CONTRACTOR LOGISTIC SUPPORT WITH DEPOT REPAIR AND RETURN, PROGRAM MANAGEMENT SUPPORT, AND DIMINISHING MANUFACTURING SOURCES AND MATERIAL SHORTAGES TECHNICAL SUPPORT FOR THE P5 COMBAT TRAINING SYSTEM (P5CTS)
 **Business designation:** Not Designated a Small Business | **Potential value:** 7331716.24
@@ -243,7 +227,7 @@ CONTRACTOR LOGISTIC SUPPORT WITH DEPOT REPAIR AND RETURN, PROGRAM MANAGEMENT SUP
 [Award FA821026FB013](https://www.usaspending.gov/award/CONT_AWD_FA821026FB013_9700_FA821025DB001_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 31. MASPEC LLC — 79/100
+## 29. MASPEC LLC — 79/100
 Department of Energy | $5,976,673 obligated | Awarded 2026-07-29
 TRAINING SUPPORT SERVICES FOR THE OFFICE OF SECURE TRANSPORTATION (OST) NA-15
 **Business designation:** Small Business | **Potential value:** 55395245.0
@@ -251,7 +235,7 @@ TRAINING SUPPORT SERVICES FOR THE OFFICE OF SECURE TRANSPORTATION (OST) NA-15
 [Award 89233126FNA400796](https://www.usaspending.gov/award/CONT_AWD_89233126FNA400796_8900_47QRAA22D00AQ_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 32. KIKAHA SOLUTIONS, LLC — 79/100
+## 30. KIKAHA SOLUTIONS, LLC — 79/100
 Department of Defense | $5,540,594 obligated | Awarded 2026-07-24
 CYBER OPERATIONS FORMAL TRAINING SUPPORT III
 **Business designation:** Small Business | **Potential value:** 5630594.0
@@ -259,7 +243,7 @@ CYBER OPERATIONS FORMAL TRAINING SUPPORT III
 [Award FA877326F0127](https://www.usaspending.gov/award/CONT_AWD_FA877326F0127_9700_FA877326D0002_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 33. THE QED GROUP LLC — 78/100
+## 31. THE QED GROUP LLC — 78/100
 Department of the Interior | $6,778,535 obligated | Awarded 2026-12-21
 MONITORING AND EVALUATION (M&E) SUPPORT SERVICES FOR DEPARTMENT OF STATE (DOS) OFFICE OF THE COORDINATOR OF U.S. ASSISTANCE TO EUROPE, EURASIA, AND CENTRAL ASIA (EUR/ACE)
 **Business designation:** Small Business | **Potential value:** 29972319.1
@@ -267,15 +251,15 @@ MONITORING AND EVALUATION (M&E) SUPPORT SERVICES FOR DEPARTMENT OF STATE (DOS) O
 [Award 140D0427F1244](https://www.usaspending.gov/award/CONT_AWD_140D0427F1244_1406_140D0423D0025_1406/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 34. RELI GROUP INC — 78/100
-Department of Homeland Security | $4,593,130 obligated | Awarded 2026-09-30
-INTEGRATED PROGRAM MANAGEMENT SUPPORT SERVICES FOR THE VETTING ANALYSIS DIVISION
-**Business designation:** Not Designated a Small Business | **Potential value:** 22962524.52
-**Lexpat angle:** Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.
-[Award 70T04026F7503N007](https://www.usaspending.gov/award/CONT_AWD_70T04026F7503N007_7013_70T05024A7503N002_7013/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+## 32. VALIANT GLOBAL DEFENSE SERVICES INC. — 78/100
+Department of Defense | $6,859,695 obligated | Awarded 2026-09-30
+COUNTERING WEAPONS OF MASS DESTRUCTION (CWMD) SECURITY COOPERATION ENGAGEMENT PROGRAM (CSCEP) SUPPORT SERVICES
+**Business designation:** Not Designated a Small Business | **Potential value:** 10359442.54
+**Lexpat angle:** Security-sector legal advisory, international law, policy and operational legal training.
+[Award HDTRA126FE079](https://www.usaspending.gov/award/CONT_AWD_HDTRA126FE079_9700_HDTRA122D0005_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 35. CONTACT GOVERNMENT SERVICES LLC — 78/100
+## 33. CONTACT GOVERNMENT SERVICES LLC — 78/100
 Department of Homeland Security | $4,969,662 obligated | Awarded 2026-09-29
 LEGAL STAFFING SUPPORT AND EDISCOVERY SERVICES
 **Business designation:** Small Business | **Potential value:** 9222054.0
@@ -283,7 +267,7 @@ LEGAL STAFFING SUPPORT AND EDISCOVERY SERVICES
 [Award 70B04C26F00001107](https://www.usaspending.gov/award/CONT_AWD_70B04C26F00001107_7014_47QSMA22D08QF_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 36. CAYUSE FEDERAL SERVICES LLC — 78/100
+## 34. CAYUSE FEDERAL SERVICES LLC — 78/100
 Department of Defense | $4,288,287 obligated | Awarded 2026-09-17
 PROCURE ENGLISH LANGUAGE TRAINING AT SHEPPARD AFB, TX USING DEFENSE LANGUAGE INSTITUTE ENGLISH LANGUAGE CENTER COURSEWARE, METHODOLOGY AND PROCESSES TO SUPPORT RSAF AND SECURITY ASSISTANCE GOALS IN THE SUPPORT OF FOREIGN MILITARY SALES CASE: SR-D-THR
 **Business designation:** Small Business | **Potential value:** 4288287.28
@@ -291,7 +275,7 @@ PROCURE ENGLISH LANGUAGE TRAINING AT SHEPPARD AFB, TX USING DEFENSE LANGUAGE INS
 [Award FA300226F0123](https://www.usaspending.gov/award/CONT_AWD_FA300226F0123_9700_FA300225D0006_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 37. ISOBOX INC — 78/100
+## 35. ISOBOX INC — 78/100
 Department of Defense | $3,988,300 obligated | Awarded 2026-09-17
 THIS REQUIREMENT IS FOR JOINT SECURITY COOPERATION GROUP - PANAMA (JSCG-P) THE PROCUREMENT OF RELOCATABLE BUILDINGS (RLBS) FOR THE JUNGLE OPERATIONS TRAINING COURSE (JOTC) IN PANAMA.
 **Business designation:** Not Designated a Small Business | **Potential value:** 3988300.0
@@ -299,7 +283,7 @@ THIS REQUIREMENT IS FOR JOINT SECURITY COOPERATION GROUP - PANAMA (JSCG-P) THE P
 [Award W912CL26CA006](https://www.usaspending.gov/award/CONT_AWD_W912CL26CA006_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 38. MORRISON & FOERSTER LLP — 78/100
+## 36. MORRISON & FOERSTER LLP — 78/100
 Department of the Treasury | $1,318,575 obligated | Awarded 2026-09-09
 LEGAL SERVICES TO SUPPORT TREASURY FINANCE AND INVESTMENT PROGRAMS / ORDER AWARD
 **Business designation:** Not Designated a Small Business | **Potential value:** 1759700.0
@@ -307,7 +291,7 @@ LEGAL SERVICES TO SUPPORT TREASURY FINANCE AND INVESTMENT PROGRAMS / ORDER AWARD
 [Award 2099AB26F00019](https://www.usaspending.gov/award/CONT_AWD_2099AB26F00019_2099_2099AB26A00001_2099/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 39. GFT INFRASTRUCTURE, INC. — 78/100
+## 37. GFT INFRASTRUCTURE, INC. — 78/100
 Department of Homeland Security | $3,638,721 obligated | Awarded 2026-08-27
 THE CONTRACTOR SHALL PROVIDE PROFESSIONAL ENGINEERING AND FACILITY CONDITION ASSESSMENTS (FCA) SERVICES TO MEASURE THE CURRENT CONDITION AND FUNCTIONALITY OF BUILDINGS AND INFRASTRUCTURE FOR THE FEDERAL LAW ENFORCEMENT TRAINING CENTERS (FLETC) TRAINI
 **Business designation:** Not Designated a Small Business | **Potential value:** 8279435.0
@@ -315,7 +299,7 @@ THE CONTRACTOR SHALL PROVIDE PROFESSIONAL ENGINEERING AND FACILITY CONDITION ASS
 [Award 70LGLY26FSSB00059](https://www.usaspending.gov/award/CONT_AWD_70LGLY26FSSB00059_7015_70Z05018DTRANSY01_7008/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 40. INFLOWLOGISTICS, LLC — 78/100
+## 38. INFLOWLOGISTICS, LLC — 78/100
 Department of Defense | $3,919,234 obligated | Awarded 2026-08-21
 READINESS TRAINING AND SECURITY COOPERATION TRAINING PERSONNEL SUPPORT
 **Business designation:** Small Business | **Potential value:** 3919233.8
@@ -323,7 +307,7 @@ READINESS TRAINING AND SECURITY COOPERATION TRAINING PERSONNEL SUPPORT
 [Award FA300226C0008](https://www.usaspending.gov/award/CONT_AWD_FA300226C0008_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 41. WITS SOLUTIONS INC. — 78/100
+## 39. WITS SOLUTIONS INC. — 78/100
 Department of Energy | $1,000,000 obligated | Awarded 2026-08-11
 LEGAL SERVICES
 **Business designation:** Small Business | **Potential value:** 1000000.0
@@ -331,7 +315,7 @@ LEGAL SERVICES
 [Award 89303026FGC400023](https://www.usaspending.gov/award/CONT_AWD_89303026FGC400023_8900_89303026DGC000012_8900/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 42. THUNDERYARD SOLUTIONS LLC — 78/100
+## 40. THUNDERYARD SOLUTIONS LLC — 78/100
 Department of the Treasury | $1,756,888 obligated | Awarded 2026-07-24
 INTELLIGENCE ANALYSIS AND PUBLICATION SERVICES SUPPORT - BRIDGE CONTRACT
 **Business designation:** Small Business | **Potential value:** 2210476.8
@@ -339,7 +323,7 @@ INTELLIGENCE ANALYSIS AND PUBLICATION SERVICES SUPPORT - BRIDGE CONTRACT
 [Award 2099AC26F00005](https://www.usaspending.gov/award/CONT_AWD_2099AC26F00005_2099_47QTCA24D00AA_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 43. MONKTON, INC. — 77/100
+## 41. MONKTON, INC. — 77/100
 Department of Homeland Security | $3,450,096 obligated | Awarded 2026-11-30
 TASK ORDER FOR OSINT SUPPORT SERVICES.
 **Business designation:** Small Business | **Potential value:** 3450096.0
@@ -347,7 +331,7 @@ TASK ORDER FOR OSINT SUPPORT SERVICES.
 [Award 70US0927F1DHS2686](https://www.usaspending.gov/award/CONT_AWD_70US0927F1DHS2686_7009_70US0926D70092102_7009/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 44. FRIENDS FROM THE CITY, LLC — 77/100
+## 42. FRIENDS FROM THE CITY, LLC — 77/100
 Department of State | $1,600,000 obligated | Awarded 2026-11-18
 CONSULAR APPOINTMENT MANAGEMENT PLATFORM
 **Business designation:** Small Business | **Potential value:** 24908163.0
@@ -355,7 +339,15 @@ CONSULAR APPOINTMENT MANAGEMENT PLATFORM
 [Award 19AQMM27F0040](https://www.usaspending.gov/award/CONT_AWD_19AQMM27F0040_1900_47QTCA23D0076_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 45. AIM-KEYBRIDGE ALLIANCE, LLC — 77/100
+## 43. A4SAFE INC. — 77/100
+Department of Homeland Security | $1,198,326 obligated | Awarded 2026-09-30
+PROCURE BIOMETRIC AND IDENTITY MANAGEMENT TRAINING SERVICES, AND SUBJECT MATTER EXPERTISE (SME) FOR ONGOING EVALUATION OF EMERGING BIOMETRIC MODALITIES AND TECHNOLOGIES, ENHANCEMENT OF PERSON-CENTRIC IDENTITY DATA STANDARDS AND BIOMETRIC DATA QUALITY
+**Business designation:** Small Business | **Potential value:** 3669312.92
+**Lexpat angle:** Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.
+[Award 70RDA126FC0000049](https://www.usaspending.gov/award/CONT_AWD_70RDA126FC0000049_7001_70RDA125A00000003_7001/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
+
+## 44. AIM-KEYBRIDGE ALLIANCE, LLC — 77/100
 Department of Defense | $3,800,000 obligated | Awarded 2026-09-25
 THIS IS AN AVLE 2.0 TASK ORDER FOR THE QUARTERMASTER (QM) SCHOOL OF THE UNITED STATES ARMY COMBINED ARMS SUPPORT COMMAND (CASCOM) G3/5/7 TRAINING DEVELOPMENT DIRECTORATE (TDD) AT FORT LEE, VA.
 **Business designation:** Small Business | **Potential value:** 3800000.0
@@ -363,7 +355,7 @@ THIS IS AN AVLE 2.0 TASK ORDER FOR THE QUARTERMASTER (QM) SCHOOL OF THE UNITED S
 [Award W911S726FA275](https://www.usaspending.gov/award/CONT_AWD_W911S726FA275_9700_W911S024D0002_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 46. AECOM TECHNICAL SERVICES, INC. — 77/100
+## 45. AECOM TECHNICAL SERVICES, INC. — 77/100
 Department of Defense | $3,070,931 obligated | Awarded 2026-09-02
 ARCHITECT-ENGINEERING (A-E) SERVICES TO COMPLETE THE FINAL REMEDIAL INVESTIGATION AND FULL RISK ASSESSMENT INCLUDING DATA GAPS AT GENTILE AIR FORCE STATION (AFS), LOCATED IN KETTERING, OHIO
 **Business designation:** Not Designated a Small Business | **Potential value:** 3070931.0
@@ -371,7 +363,7 @@ ARCHITECT-ENGINEERING (A-E) SERVICES TO COMPLETE THE FINAL REMEDIAL INVESTIGATIO
 [Award FA890326F0070](https://www.usaspending.gov/award/CONT_AWD_FA890326F0070_9700_FA890325D0002_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 47. Q&AGEISS LLC — 77/100
+## 46. Q&AGEISS LLC — 77/100
 Department of Defense | $1,478,469 obligated | Awarded 2026-08-26
 CMB ENVIRONMENT AND TRAINING SUPPORT FOR FORT POLK, LA
 **Business designation:** Small Business | **Potential value:** 4376376.73
@@ -379,7 +371,7 @@ CMB ENVIRONMENT AND TRAINING SUPPORT FOR FORT POLK, LA
 [Award W9126G26FA312](https://www.usaspending.gov/award/CONT_AWD_W9126G26FA312_9700_47QRCA25DA399_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 48. THE LEONARD RESOURCE GROUP INC — 77/100
+## 47. THE LEONARD RESOURCE GROUP INC — 77/100
 Department of Agriculture | $2,582,387 obligated | Awarded 2026-07-14
 THIS REQUIREMENT PROVIDES COMPREHENSIVE COMMUNICATIONS, BRANDING, TECHNICAL ASSISTANCE, AND DIGITAL SUPPORT SERVICES TO EXPAND AND STRENGTHEN THE SNAP EMPLOYMENT AND TRAINING (SNAP E&T) MORE THAN A JOB NATIONAL CAMPAIGN. THE CONTRACTOR WILL DELIV
 **Business designation:** Small Business | **Potential value:** 2582386.85
@@ -387,23 +379,15 @@ THIS REQUIREMENT PROVIDES COMPREHENSIVE COMMUNICATIONS, BRANDING, TECHNICAL ASSI
 [Award 12319826F5001](https://www.usaspending.gov/award/CONT_AWD_12319826F5001_12F2_12319821A0017_12F2/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 49. GBTI SOLUTIONS INC — 75/100
-Department of Homeland Security | $7,526,606 obligated | Awarded 2026-09-30
-PROGRAM, PROJECT, AND MISSION SUPPORT SERVICES (PPMSS) SUPPORTING OFFICE OF FACILITIES AND ASSET MANAGEMENT (OFAM)
-**Business designation:** Small Business | **Potential value:** 50990092.18
-**Lexpat angle:** Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.
-[Award 70B01C26F00000796](https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000796_7014_47QRCA25DSA44_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+## 48. NOBLIS, INC. — 75/100
+Department of Homeland Security | $5,387,681 obligated | Awarded 2026-09-30
+FOR INTELLIGENCE SUPPORT SERVICES TO ENSURE UNINTERRUPTED PROGRAMMATIC SUPPORT FOR THE CBRN MISSION
+**Business designation:** Not Designated a Small Business | **Potential value:** 5387680.62
+**Lexpat angle:** Legal analysis of investigative findings, evidence assessment and defensible reporting.
+[Award 70FA9026F00000006](https://www.usaspending.gov/award/CONT_AWD_70FA9026F00000006_7022_47QRCA25DU596_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 50. CARAHSOFT TECHNOLOGY CORP — 75/100
-Social Security Administration | $5,152,875 obligated | Awarded 2026-09-30
-BPA CALL ORDER FOR IDENTITY VERIFICATION, DOCUMENT AUTHENTICATION, BIOMETRIC VERIFICATION, AND FRAUD/RISK DETECTION SERVICES
-**Business designation:** Not Designated a Small Business | **Potential value:** 5152875.0
-**Lexpat angle:** Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.
-[Award 28321326FA0010231](https://www.usaspending.gov/award/CONT_AWD_28321326FA0010231_2800_28321326A00040016_2800/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
-**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
-
-## 51. ENTERPRISE TECHNOLOGY SOLUTIONS, INC. — 75/100
+## 49. ENTERPRISE TECHNOLOGY SOLUTIONS, INC. — 75/100
 Department of Defense | $5,060,700 obligated | Awarded 2026-09-24
 PRDS - 26OMMC - PAI/OSINT-DC-DECRYPT USER LICENSE PROCUREMENT
 **Business designation:** Small Business | **Potential value:** 5060699.52
@@ -411,7 +395,7 @@ PRDS - 26OMMC - PAI/OSINT-DC-DECRYPT USER LICENSE PROCUREMENT
 [Award M6785426F0251](https://www.usaspending.gov/award/CONT_AWD_M6785426F0251_9700_NNG15SD76B_8000/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 52. MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC. — 75/100
+## 50. MANTECH ADVANCED SYSTEMS INTERNATIONAL, INC. — 75/100
 Department of Homeland Security | $60,829,484 obligated | Awarded 2026-09-17
 BUSINESS INTELLIGENCE SUPPORT SERVICES
 **Business designation:** Not Designated a Small Business | **Potential value:** 306913110.0
@@ -419,7 +403,7 @@ BUSINESS INTELLIGENCE SUPPORT SERVICES
 [Award 70B04C26F00000357](https://www.usaspending.gov/award/CONT_AWD_70B04C26F00000357_7014_47QTCK18D0031_4732/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 53. SCALE AI, INC. — 75/100
+## 51. SCALE AI, INC. — 75/100
 Department of Defense | $4,246,930 obligated | Awarded 2026-09-08
 ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEARCH LABORATORY
 **Business designation:** Small Business | **Potential value:** 6319280.0
@@ -427,7 +411,7 @@ ARTIFICIAL INTELLIGENCE SUPPORT FOR BASIC AND APPLIED RESEARCH OF THE ARMY RESEA
 [Award W911QX26FA121](https://www.usaspending.gov/award/CONT_AWD_W911QX26FA121_9700_W911QX25DA011_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 54. SAILDRONE INC — 75/100
+## 52. SAILDRONE INC — 75/100
 Department of Homeland Security | $8,518,492 obligated | Awarded 2026-08-21
 CALL ORDER FOR NORTHEAST AND GREAT LAKES DISTRICTS MARITIME DOMAIN AWARENESS.
 **Business designation:** Not Designated a Small Business | **Potential value:** 8518492.36
@@ -435,12 +419,28 @@ CALL ORDER FOR NORTHEAST AND GREAT LAKES DISTRICTS MARITIME DOMAIN AWARENESS.
 [Award 70Z02326F75100003](https://www.usaspending.gov/award/CONT_AWD_70Z02326F75100003_7008_70Z02325A75100001_7008/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
-## 55. LOCKHEED MARTIN CORPORATION — 75/100
+## 53. LOCKHEED MARTIN CORPORATION — 75/100
 Department of Defense | $21,292,944 obligated | Awarded 2026-08-06
 AIR COMMANDO TRAINING SUPPORT
 **Business designation:** Not Designated a Small Business | **Potential value:** 24247256.52
 **Lexpat angle:** Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.
 [Award FA862126CB006](https://www.usaspending.gov/award/CONT_AWD_FA862126CB006_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
+
+## 54. BEAVERFIT NORTH AMERICA LLC — 74/100
+Department of Defense | $8,000,000 obligated | Awarded 2026-09-30
+THE CONTRACTOR SHALL PROVIDE A COMPLETE DESIGN-BUILD TURNKEY SOLUTION FOR A TACTICAL OPERATIONS AND HUMAN PERFORMANCE FACILITY (HPF) AT TINKER AIR FORCE BASE, OK TO MEET THE FITNESS MISSION OF US NAVY - STRATEGIC COMMUNICATIONS WING ONE.
+**Business designation:** Small Business | **Potential value:** 9000000.0
+**Lexpat angle:** Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.
+[Award W911S026FA279](https://www.usaspending.gov/award/CONT_AWD_W911S026FA279_9700_W911S026DA009_9700/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
+**Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
+
+## 55. RELI GROUP INC — 74/100
+Department of Homeland Security | $4,593,130 obligated | Awarded 2026-09-30
+INTEGRATED PROGRAM MANAGEMENT SUPPORT SERVICES FOR THE VETTING ANALYSIS DIVISION
+**Business designation:** Not Designated a Small Business | **Potential value:** 22962524.52
+**Lexpat angle:** Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.
+[Award 70T04026F7503N007](https://www.usaspending.gov/award/CONT_AWD_70T04026F7503N007_7013_70T05024A7503N002_7013/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
 ## 56. FLUOR INTERCONTINENTAL, INC — 74/100
@@ -636,9 +636,9 @@ TRADE AND ECONOMIC SECURITY SUPPORT SERVICES (CFIUS) REQUIREMENT
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
 
 ## 80. AQUILA SPIRIT - PURDY GROUP JV LLC — 74/100
-Department of Defense | $2,890,737 obligated | Awarded 2026-09-06
+Department of Defense | $2,864,913 obligated | Awarded 2026-09-06
 ERP TRAINING SERVICES AT NAVSUP WSS
-**Business designation:** Small Business | **Potential value:** 14893848.48
+**Business designation:** Small Business | **Potential value:** 14760796.44
 **Lexpat angle:** Provide subject-matter experts, curriculum, facilitation, exercises, assessments and train-the-trainer support.
 [Award N0018926CW032](https://www.usaspending.gov/award/CONT_AWD_N0018926CW032_9700_-NONE-_-NONE-/) — Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.
 **Outreach:** Program manager, capture/BD manager or subcontracting lead; ask about specialist delivery, staffing or teaming needs.
