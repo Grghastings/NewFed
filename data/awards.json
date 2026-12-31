@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-30T18:33:02.625717+00:00",
-    "start": "2026-07-03",
-    "end": "2026-12-30",
+    "updated_at": "2026-12-31T18:53:27.110169+00:00",
+    "start": "2026-07-04",
+    "end": "2026-12-31",
     "minimum": 1000000,
     "queries": 140,
-    "raw_awards": 1174,
+    "raw_awards": 1187,
     "capped_queries": [],
     "method": "Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days."
   },
@@ -3178,59 +3178,6 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_70RCSJ26FR0000046_7001_47QRCA25DU144_4732/"
     },
     {
-      "id": "CONT_AWD_W911S026FA279_9700_W911S026DA009_9700",
-      "award_id": "W911S026FA279",
-      "company": "BEAVERFIT NORTH AMERICA LLC",
-      "uei": "L2VKL25HGAM7",
-      "description": "THE CONTRACTOR SHALL PROVIDE A COMPLETE DESIGN-BUILD TURNKEY SOLUTION FOR A TACTICAL OPERATIONS AND HUMAN PERFORMANCE FACILITY (HPF) AT TINKER AIR FORCE BASE, OK TO MEET THE FITNESS MISSION OF US NAVY - STRATEGIC COMMUNICATIONS WING ONE.",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Army",
-      "amount": 8000000.0,
-      "award_date": "2026-09-30",
-      "start_date": "2026-09-30",
-      "end_date": "2027-12-30",
-      "naics": "236220",
-      "psc": "Y1JZ",
-      "location": "OKLAHOMA CITY, OK, UNITED STATES",
-      "categories": [
-        "Strategic communications & engagement"
-      ],
-      "matched_terms": [
-        "strategic communications"
-      ],
-      "search_terms": [
-        "strategic communications"
-      ],
-      "score": 74,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 15,
-        "recency": 8,
-        "remaining performance": 10
-      },
-      "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_W911S026FA279_9700_W911S026DA009_9700/",
-      "business_designation": "Small Business",
-      "business_categories": [
-        "Category Business",
-        "Limited Liability Corporation",
-        "Manufacturer of Goods",
-        "Partnership or Limited Liability Partnership",
-        "Small Business",
-        "Special Designations",
-        "U.S.-Owned Business",
-        "Veteran Owned Business"
-      ],
-      "parent_company": "BEAVERFIT NORTH AMERICA LLC",
-      "potential_value": 9000000.0,
-      "set_aside": null,
-      "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
       "id": "CONT_AWD_70T04026F7503N007_7013_70T05024A7503N002_7013",
       "award_id": "70T04026F7503N007",
       "company": "RELI GROUP INC",
@@ -6009,7 +5956,23 @@
       },
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_13TECH27F0002_1323_13TECH27A0001_1323/"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_13TECH27F0002_1323_13TECH27A0001_1323/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Partnership or Limited Liability Partnership",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "TRUE ZERO TECHNOLOGIES, LLC",
+      "potential_value": 8551965.89,
+      "set_aside": null,
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_140D0427F1226_1406_140D0424A0023_1406",
@@ -6119,6 +6082,42 @@
       "pitch": "Prosecutor and investigator training, legal research, case clinics and evidence development.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900/"
+    },
+    {
+      "id": "CONT_AWD_W911S026FA279_9700_W911S026DA009_9700",
+      "award_id": "W911S026FA279",
+      "company": "BEAVERFIT NORTH AMERICA LLC",
+      "uei": "L2VKL25HGAM7",
+      "description": "THE CONTRACTOR SHALL PROVIDE A COMPLETE DESIGN-BUILD TURNKEY SOLUTION FOR A TACTICAL OPERATIONS AND HUMAN PERFORMANCE FACILITY (HPF) AT TINKER AIR FORCE BASE, OK TO MEET THE FITNESS MISSION OF US NAVY - STRATEGIC COMMUNICATIONS WING ONE.",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Army",
+      "amount": 8000000.0,
+      "award_date": "2026-09-30",
+      "start_date": "2026-09-30",
+      "end_date": "2027-12-30",
+      "naics": "236220",
+      "psc": "Y1JZ",
+      "location": "OKLAHOMA CITY, OK, UNITED STATES",
+      "categories": [
+        "Strategic communications & engagement"
+      ],
+      "matched_terms": [
+        "strategic communications"
+      ],
+      "search_terms": [
+        "strategic communications"
+      ],
+      "score": 71,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 15,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Support communications strategy, stakeholder engagement, research, risk assessment and international outreach.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_W911S026FA279_9700_W911S026DA009_9700/"
     },
     {
       "id": "CONT_AWD_70B01C26F00000796_7014_47QRCA25DSA44_4732",
@@ -8476,6 +8475,42 @@
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_15BPCC27F00000026_1540_75N98119D00015_7529/"
+    },
+    {
+      "id": "CONT_AWD_HR001127FE001_9700_47QRCA25DU593_4732",
+      "award_id": "HR001127FE001",
+      "company": "SYSTEMS PLANNING AND ANALYSIS, INC.",
+      "uei": "TRE8LWVNNXL3",
+      "description": "DARPA BIOLOGICAL TECHNOLOGIES OFFICE (BTO) ARTIFICIAL INTELLIGENCE (AI)-FIRST MISSION SUPPORT SERVICES",
+      "agency": "Department of Defense",
+      "subagency": "Defense Advanced Research Projects Agency",
+      "amount": 3865458.13,
+      "award_date": "2026-10-01",
+      "start_date": "2026-10-19",
+      "end_date": "2027-04-18",
+      "naics": "541350",
+      "psc": "R499",
+      "location": "ARLINGTON, VA, UNITED STATES",
+      "categories": [
+        "Defense mission & operational support"
+      ],
+      "matched_terms": [
+        "mission support"
+      ],
+      "search_terms": [
+        "mission support"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_HR001127FE001_9700_47QRCA25DU593_4732/"
     },
     {
       "id": "CONT_AWD_2099CF26F00034_2099_2032H521A00024_2050",
