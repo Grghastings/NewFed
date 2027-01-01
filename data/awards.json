@@ -1,11 +1,11 @@
 {
   "meta": {
-    "updated_at": "2026-12-31T18:53:27.110169+00:00",
-    "start": "2026-07-04",
-    "end": "2026-12-31",
+    "updated_at": "2027-01-01T18:54:40.431205+00:00",
+    "start": "2026-07-05",
+    "end": "2027-01-01",
     "minimum": 1000000,
     "queries": 140,
-    "raw_awards": 1187,
+    "raw_awards": 1189,
     "capped_queries": [],
     "method": "Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days."
   },
@@ -427,8 +427,8 @@
     {
       "id": "CONT_AWD_15JPSS27F00000063_1501_15JPSS20D00000035_1501",
       "award_id": "15JPSS27F00000063",
-      "company": "PAE GOVERNMENT SERVICES, INC.",
-      "uei": "JENBF1KKWZ93",
+      "company": "AMENTUM SERVICES, INC.",
+      "uei": "QEMLRQA7PLG4",
       "description": "WESTERN HEM DIGITAL FORENSICS",
       "agency": "Department of Justice",
       "subagency": "Offices, Boards and Divisions",
@@ -479,8 +479,8 @@
     {
       "id": "CONT_AWD_15JPSS27F00000032_1501_15JPSS20D00000035_1501",
       "award_id": "15JPSS27F00000032",
-      "company": "PAE GOVERNMENT SERVICES, INC.",
-      "uei": "JENBF1KKWZ93",
+      "company": "AMENTUM SERVICES, INC.",
+      "uei": "QEMLRQA7PLG4",
       "description": "WESTERN HEM DIGITAL FORENSICS",
       "agency": "Department of Justice",
       "subagency": "Offices, Boards and Divisions",
@@ -774,57 +774,6 @@
       "potential_value": 8979992.66,
       "set_aside": null,
       "subcontracting_plan": "PLAN NOT REQUIRED",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
-    },
-    {
-      "id": "CONT_AWD_2032L227F00002_2001_2032L226A00006_2050",
-      "award_id": "2032L227F00002",
-      "company": "ID.ME, LLC",
-      "uei": "JYE9SCGRXRK7",
-      "description": "ORDER FOR IDENTITY VERIFICATION AND AUTHENTICATION PRODUCTS AND SERVICES (ID.ME).",
-      "agency": "Department of the Treasury",
-      "subagency": "Departmental Offices",
-      "amount": 14493886.0,
-      "award_date": "2026-12-21",
-      "start_date": "2026-12-21",
-      "end_date": "2027-12-31",
-      "naics": "541519",
-      "psc": "DA10",
-      "location": "MCLEAN, VA, UNITED STATES",
-      "categories": [
-        "Technology, data & due diligence"
-      ],
-      "matched_terms": [
-        "identity verification"
-      ],
-      "search_terms": [
-        "identity verification"
-      ],
-      "score": 81,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 15,
-        "recency": 15,
-        "remaining performance": 10
-      },
-      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_2032L227F00002_2001_2032L226A00006_2050/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Limited Liability Corporation",
-        "Not Designated a Small Business",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "ID.ME, LLC",
-      "potential_value": 54476079.0,
-      "set_aside": null,
-      "subcontracting_plan": null,
       "reported_subawards": 0,
       "detail_status": "Retrieved"
     },
@@ -1710,6 +1659,57 @@
       "potential_value": 5630594.0,
       "set_aside": null,
       "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
+    },
+    {
+      "id": "CONT_AWD_2032L227F00002_2001_2032L226A00006_2050",
+      "award_id": "2032L227F00002",
+      "company": "ID.ME, LLC",
+      "uei": "JYE9SCGRXRK7",
+      "description": "ORDER FOR IDENTITY VERIFICATION AND AUTHENTICATION PRODUCTS AND SERVICES (ID.ME).",
+      "agency": "Department of the Treasury",
+      "subagency": "Departmental Offices",
+      "amount": 14493886.0,
+      "award_date": "2026-12-21",
+      "start_date": "2026-12-21",
+      "end_date": "2027-12-31",
+      "naics": "541519",
+      "psc": "DA10",
+      "location": "MCLEAN, VA, UNITED STATES",
+      "categories": [
+        "Technology, data & due diligence"
+      ],
+      "matched_terms": [
+        "identity verification"
+      ],
+      "search_terms": [
+        "identity verification"
+      ],
+      "score": 78,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 15,
+        "recency": 15,
+        "remaining performance": 7
+      },
+      "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_2032L227F00002_2001_2032L226A00006_2050/",
+      "business_designation": "Not Designated a Small Business",
+      "business_categories": [
+        "Category Business",
+        "Corporate Entity Not Tax Exempt",
+        "Limited Liability Corporation",
+        "Not Designated a Small Business",
+        "Special Designations",
+        "U.S.-Owned Business"
+      ],
+      "parent_company": "ID.ME, LLC",
+      "potential_value": 54476079.0,
+      "set_aside": null,
+      "subcontracting_plan": null,
       "reported_subawards": 0,
       "detail_status": "Retrieved"
     },
@@ -3954,7 +3954,7 @@
       "potential_value": 24964991.14,
       "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
       "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
-      "reported_subawards": 0,
+      "reported_subawards": 6,
       "detail_status": "Retrieved"
     },
     {
@@ -4568,21 +4568,7 @@
       },
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA226FR0000058_7001_GS00F046CA_4732/",
-      "business_designation": "Not Designated a Small Business",
-      "business_categories": [
-        "Category Business",
-        "Corporate Entity Not Tax Exempt",
-        "Not Designated a Small Business",
-        "Special Designations",
-        "U.S.-Owned Business"
-      ],
-      "parent_company": "AMENTUM HOLDINGS INC.",
-      "potential_value": 23710400.0,
-      "set_aside": null,
-      "subcontracting_plan": "INDIVIDUAL SUBCONTRACT PLAN",
-      "reported_subawards": 0,
-      "detail_status": "Retrieved"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_70RDA226FR0000058_7001_GS00F046CA_4732/"
     },
     {
       "id": "CONT_AWD_N0018926CW032_9700_-NONE-_-NONE-",
@@ -6045,7 +6031,23 @@
       },
       "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0029_4732_GS23F058AA_4732/"
+      "url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0029_4732_GS23F058AA_4732/",
+      "business_designation": "Small Business",
+      "business_categories": [
+        "Category Business",
+        "Limited Liability Corporation",
+        "Service Disabled Veteran Owned Business",
+        "Small Business",
+        "Special Designations",
+        "U.S.-Owned Business",
+        "Veteran Owned Business"
+      ],
+      "parent_company": "PLANATE MANAGEMENT GROUP LLC",
+      "potential_value": 3700470.97,
+      "set_aside": "SMALL BUSINESS SET ASIDE - TOTAL",
+      "subcontracting_plan": "PLAN NOT REQUIRED",
+      "reported_subawards": 0,
+      "detail_status": "Retrieved"
     },
     {
       "id": "CONT_AWD_19GE5026F7025_1900_19GE5026A0135_1900",
@@ -8182,42 +8184,6 @@
       "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_W15QKN26CA023_9700_-NONE-_-NONE-/"
-    },
-    {
-      "id": "CONT_AWD_N0003926FE049_9700_N0003925DE012_9700",
-      "award_id": "N0003926FE049",
-      "company": "NEWSAT NORTH AMERICA, LLC",
-      "uei": "HCUVLY5JJJF8",
-      "description": "IRAQI NAVY C4ISR MSS UPGRADE AND SUSTAINMENT (IQ-P-GAI) FOR ORGANIZATION PMW 740",
-      "agency": "Department of Defense",
-      "subagency": "Department of the Navy",
-      "amount": 4237225.99,
-      "award_date": "2026-08-03",
-      "start_date": "2026-08-03",
-      "end_date": "2027-12-31",
-      "naics": "541330",
-      "psc": "N059",
-      "location": "IRAQ",
-      "categories": [
-        "Defense mission & operational support"
-      ],
-      "matched_terms": [
-        "C4ISR"
-      ],
-      "search_terms": [
-        "C4ISR"
-      ],
-      "score": 69,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 10
-      },
-      "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_N0003926FE049_9700_N0003925DE012_9700/"
     },
     {
       "id": "CONT_AWD_70RFP326FREH00024_7001_47QRCA24DV146_4732",
@@ -10849,6 +10815,42 @@
       "url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0730_1406_140D0424A0016_1406/"
     },
     {
+      "id": "CONT_AWD_N0003926FE049_9700_N0003925DE012_9700",
+      "award_id": "N0003926FE049",
+      "company": "NEWSAT NORTH AMERICA, LLC",
+      "uei": "HCUVLY5JJJF8",
+      "description": "IRAQI NAVY C4ISR MSS UPGRADE AND SUSTAINMENT (IQ-P-GAI) FOR ORGANIZATION PMW 740",
+      "agency": "Department of Defense",
+      "subagency": "Department of the Navy",
+      "amount": 4237225.99,
+      "award_date": "2026-08-03",
+      "start_date": "2026-08-03",
+      "end_date": "2027-12-31",
+      "naics": "541330",
+      "psc": "N059",
+      "location": "IRAQ",
+      "categories": [
+        "Defense mission & operational support"
+      ],
+      "matched_terms": [
+        "C4ISR"
+      ],
+      "search_terms": [
+        "C4ISR"
+      ],
+      "score": 66,
+      "score_breakdown": {
+        "scope evidence": 26,
+        "service signal": 15,
+        "value": 10,
+        "recency": 8,
+        "remaining performance": 7
+      },
+      "pitch": "Explore non-operational advisory, program coordination, policy, regulatory expertise, partner engagement, training and specialist staffing.",
+      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
+      "url": "https://www.usaspending.gov/award/CONT_AWD_N0003926FE049_9700_N0003925DE012_9700/"
+    },
+    {
       "id": "CONT_AWD_70FB8026F00000058_7022_70FB8025A00000001_7022",
       "award_id": "70FB8026F00000058",
       "company": "THE CADMUS GROUP LLC",
@@ -11315,44 +11317,6 @@
       "pitch": "Support requirements analysis, compliance, quality assurance, data governance, risk assessment, investigative interpretation and SME training.",
       "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
       "url": "https://www.usaspending.gov/award/CONT_AWD_70FB7026F00000080_7022_70FB7025D00000001_7022/"
-    },
-    {
-      "id": "CONT_AWD_70Z02326FDCMS0004_7008_70Z02323A50000001_7008",
-      "award_id": "70Z02326FDCMS0004",
-      "company": "JAVA PRODUCTIONS, INC.",
-      "uei": "H7P7MNLLPCA3",
-      "description": "DEPUTY COMMANDANT FOR SYSTEMS (DCS) CHANGE MANAGEMENT SUPPORT FOR INITIAL OPERATIONAL CAPABILITY TO FULL OPERATIONAL CAPABILITY",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Coast Guard",
-      "amount": 1492120.34,
-      "award_date": "2026-09-01",
-      "start_date": "2026-09-01",
-      "end_date": "2026-12-31",
-      "naics": "541611",
-      "psc": "R408",
-      "location": "WASHINGTON, DC, UNITED STATES",
-      "categories": [
-        "Program delivery & advisory"
-      ],
-      "matched_terms": [
-        "change management"
-      ],
-      "search_terms": [
-        "change management",
-        "management consulting",
-        "program management support"
-      ],
-      "score": 62,
-      "score_breakdown": {
-        "scope evidence": 26,
-        "service signal": 15,
-        "value": 10,
-        "recency": 8,
-        "remaining performance": 3
-      },
-      "pitch": "Provide program managers, senior advisors, local experts, training and M&E support; ask which work packages require surge personnel or specialist partners.",
-      "caution": "Potential fit only; verify statement of work and prime contractor staffing/subcontracting needs.",
-      "url": "https://www.usaspending.gov/award/CONT_AWD_70Z02326FDCMS0004_7008_70Z02323A50000001_7008/"
     },
     {
       "id": "CONT_AWD_W9128A26PA010_9700_-NONE-_-NONE-",
