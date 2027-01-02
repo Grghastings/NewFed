@@ -1,5 +1,5 @@
 # Lexpat — top 100 contract leads
-Updated 2027-01-01 | 2026-07-05 to 2027-01-01
+Updated 2027-01-02 | 2026-07-06 to 2027-01-02
 
 Rule-based relevance screening; not evidence of vacancies or subcontract availability. Award Amount is reported obligated amount, not ceiling. Award-level business designation and potential value are included when detail retrieval succeeds; designation is not employee count. Contact details are not verified. Broad delivery opportunities are hypotheses, not confirmed needs. DoD data may lag 90 days.
 
